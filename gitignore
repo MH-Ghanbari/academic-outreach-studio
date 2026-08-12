@@ -1,0 +1,14 @@
+# Real outreach data (professor emails, generated email bodies, personal profile)
+# NEVER commit this — it contains personal/private information.
+outreach_data.json
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python (if you later add tooling)
+__pycache__/
+*.pyc
+.venv/
+venv/

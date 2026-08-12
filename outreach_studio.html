@@ -1,0 +1,2325 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Outreach Studio — AI Assistant</title>
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f3f4f9;
+      --bg-grad: radial-gradient(1200px 500px at 100% -10%, #eef1ff 0%, rgba(238,241,255,0) 60%),
+                 radial-gradient(900px 400px at -10% 0%, #f2fbf7 0%, rgba(242,251,247,0) 55%);
+      --card: #ffffff; --card-soft: #fbfbfe; --border: #e6e8f2; --border-soft: #eef0f8;
+      --text: #171a2b; --text-strong: #0d0f1c; --muted: #6b7080; --muted-soft: #9096a8;
+      --accent: #4f46e5; --accent-2: #7c3aed; --accent-soft: #eef0ff; --accent-strong: #3730a3;
+      --accent-grad: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+      --danger: #dc3545; --danger-soft: #fdecee; --success: #16a672; --success-soft: #e7f8f1;
+      --warn: #b7791f; --warn-soft: #fdf3e0; --input: #f8f9fd;
+      --shadow-sm: 0 1px 2px rgba(23,26,43,.05);
+      --shadow-md: 0 6px 20px -6px rgba(35,38,80,.12);
+      --shadow-lg: 0 20px 50px -12px rgba(30,32,70,.22);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg-grad), var(--bg);
+      background-attachment: fixed;
+      color: var(--text);
+      font-family: "Vazirmatn", "Segoe UI", Tahoma, sans-serif;
+      line-height: 1.7;
+      font-size: 14.5px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 1250px; margin: 0 auto; padding: 0 20px 60px; }
+    ::selection { background: var(--accent-soft); color: var(--accent-strong); }
+    h1, h2, h3 { margin: 0 0 6px; font-weight: 700; letter-spacing: -0.015em; color: var(--text-strong); }
+    h1 { font-size: 22px; }
+    h2 { font-size: 15.5px; display: flex; align-items: center; gap: 9px; font-weight: 700; }
+    h2 .num { display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; border-radius:8px; background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 800; flex: none; }
+    .muted { color: var(--muted); }
+    .small { font-size: 12px; }
+    .hidden { display: none !important; }
+    code { background: var(--accent-soft); color: var(--accent-strong); padding: 2px 7px; border-radius: 6px; font-size: 12px; font-family: ui-monospace, Consolas, monospace; }
+
+    /* ===== Hero header ===== */
+    .hero {
+      position: sticky; top: 0; z-index: 40;
+      backdrop-filter: saturate(160%) blur(14px);
+      background: rgba(243,244,249,.78);
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .hero-inner {
+      max-width: 1250px; margin: 0 auto; padding: 16px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-icon {
+      width: 42px; height: 42px; border-radius: 12px; flex: none;
+      background: var(--accent-grad); display: flex; align-items: center; justify-content: center;
+      font-size: 20px; box-shadow: var(--shadow-md);
+    }
+    .brand-text h1 { margin: 0; }
+    .brand-text p { margin: 2px 0 0; color: var(--muted); font-size: 12.5px; }
+    .hero-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600;
+      padding: 6px 12px; border-radius: 999px; background: var(--card); border: 1px solid var(--border);
+      color: var(--muted); box-shadow: var(--shadow-sm);
+    }
+    .pill .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--muted-soft); flex: none; }
+    .pill.ok .dot { background: var(--success); box-shadow: 0 0 0 3px var(--success-soft); }
+    .pill.bad .dot { background: var(--danger); box-shadow: 0 0 0 3px var(--danger-soft); }
+
+    main.container { padding-top: 22px; }
+
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 22px; margin: 16px 0;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow .2s ease;
+    }
+    .card:hover { box-shadow: var(--shadow-md); }
+    .card > h2 { margin-bottom: 4px; }
+
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px; margin-bottom: 14px;
+    }
+    label { display: block; font-size: 12.5px; color: var(--muted); margin-bottom: 10px; font-weight: 600; }
+    input, select, textarea {
+      width: 100%; background: var(--input); color: var(--text);
+      border: 1px solid var(--border); border-radius: 11px;
+      padding: 10px 12px; margin-top: 7px; outline: none; font: inherit;
+      transition: border-color .15s, box-shadow .15s, background .15s;
+    }
+    input:hover, select:hover, textarea:hover { border-color: #d5d9ea; }
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); background: #fff;
+    }
+    textarea { resize: vertical; }
+    .row { display: flex; gap: 9px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+    .btn {
+      border: none; border-radius: 11px; padding: 10px 16px; cursor: pointer;
+      background: var(--accent-grad); color: white; font-weight: 700; font-size: 13.5px;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 6px; justify-content: center; text-align: center;
+      box-shadow: 0 4px 14px -4px rgba(79,70,229,.45);
+      transition: opacity .15s, transform .08s, box-shadow .15s;
+      font-family: inherit;
+    }
+    .btn:hover { opacity: .94; transform: translateY(-1px); box-shadow: 0 8px 20px -6px rgba(79,70,229,.5); }
+    .btn:active { transform: translateY(0); }
+    .btn.secondary {
+      background: var(--card); border: 1px solid var(--border); color: var(--text);
+      box-shadow: var(--shadow-sm);
+    }
+    .btn.secondary:hover { background: var(--accent-soft); border-color: #c7cbf5; color: var(--accent-strong); box-shadow: var(--shadow-sm); }
+    .btn.danger { background: var(--card); border: 1px solid var(--border); color: var(--danger); box-shadow: var(--shadow-sm); }
+    .btn.danger:hover { background: var(--danger-soft); border-color: #f3c6cb; }
+    .btn.small { padding: 6px 10px; border-radius: 9px; font-size: 12px; }
+    .btn.warn { background: var(--warn-soft); border: 1px solid #eecf8a; color: var(--warn); box-shadow: none; }
+    .btn:disabled { opacity: .5; cursor: not-allowed; transform: none; }
+
+    .table-wrap { overflow: auto; margin-top: 14px; border: 1px solid var(--border); border-radius: 14px; }
+    table { width: 100%; border-collapse: collapse; min-width: 1150px; }
+    th, td { padding: 12px 10px; border-bottom: 1px solid var(--border-soft); text-align: right; vertical-align: top; }
+    th { color: var(--muted); font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; background: var(--card-soft); position: sticky; top: 0; }
+    tbody tr { transition: background .12s; }
+    tbody tr:nth-child(even) { background: #fbfcfe; }
+    tr:hover td { background: var(--accent-soft) !important; }
+
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; margin: 12px 0; }
+    .stat {
+      background: var(--card-soft); border: 1px solid var(--border); border-radius: 14px; padding: 14px; text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .stat b { display: block; font-size: 22px; color: var(--text-strong); font-weight: 800; }
+    .stat.warn-stat { background: var(--warn-soft); border-color: #eecf8a; }
+
+    .toolbar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 12px 0; }
+    .toolbar input, .toolbar select { width: auto; min-width: 170px; flex: 1; margin: 0; }
+
+    .progress { display: none; height: 16px; background: var(--input); border: 1px solid var(--border); border-radius: 999px; overflow: hidden; margin: 12px 0; }
+    .progress div { height: 100%; width: 0; background: var(--accent-grad); color: white; font-size: 10px; text-align: center; line-height: 16px; font-weight: 700; transition: width .2s; }
+
+    .status { min-height: 20px; margin: 10px 0; font-size: 13.5px; white-space: pre-wrap; font-weight: 500; }
+    .status.success { color: var(--success); }
+    .status.error { color: var(--danger); }
+    .status.warn { color: var(--warn); }
+
+    .modal { position: fixed; inset: 0; background: rgba(15,17,32,.55); backdrop-filter: blur(3px); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 100; }
+    .modal.hidden { display: none; }
+    .modal-card { width: min(860px, 100%); max-height: 92vh; overflow: auto; background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 24px; box-shadow: var(--shadow-lg); }
+
+    .actions { display: flex; gap: 5px; flex-wrap: wrap; }
+    a { color: var(--accent); font-weight: 600; }
+    .email-buttons { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+    .email-buttons a, .email-buttons button { font-size: 12px; padding: 7px 11px; }
+
+    .attachment-box {
+      background: var(--input); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px;
+    }
+    .checkbox-label {
+      display: flex; align-items: center; gap: 9px;
+      color: var(--text); font-size: 13.5px; margin: 12px 0; cursor: pointer; font-weight: 500;
+    }
+    .checkbox-label input { width: auto; margin: 0; accent-color: var(--accent); }
+    .file-info { margin-top: 8px; font-size: 12px; color: var(--muted); }
+    .file-info.has-file { color: var(--success); font-weight: 600; }
+
+    .guide {
+      background: var(--input); padding: 14px 16px; border-radius: 12px;
+      margin: 12px 0; line-height: 2; font-size: 13px; border: 1px solid var(--border-soft);
+    }
+    .badge {
+      display: inline-block; font-size: 11px; padding: 3px 9px; border-radius: 999px;
+      background: var(--warn-soft); color: var(--warn); border: 1px solid #eecf8a; font-weight: 700;
+    }
+    .section-hint { font-size: 12.5px; color: var(--muted); margin: -2px 0 14px; }
+
+    /* ===== Priority / status chips inside the table ===== */
+    select[data-field="priority"] { font-weight: 800; }
+    select[data-field="status"] { font-weight: 600; }
+
+    /* ===== Provider preset cards ===== */
+    .provider-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 10px; margin: 4px 0 16px;
+    }
+    .provider-card {
+      text-align: right; cursor: pointer; border: 1.5px solid var(--border); background: var(--card-soft);
+      border-radius: 14px; padding: 13px 14px; transition: all .15s; position: relative;
+    }
+    .provider-card:hover { border-color: var(--accent); box-shadow: var(--shadow-sm); transform: translateY(-1px); }
+    .provider-card.active { border-color: var(--accent); background: var(--accent-soft); box-shadow: 0 0 0 3px rgba(79,70,229,.12); }
+    .provider-card .p-title { font-weight: 700; font-size: 13.5px; display: flex; align-items: center; gap: 6px; }
+    .provider-card .p-desc { font-size: 11.5px; color: var(--muted); margin-top: 4px; line-height: 1.6; }
+    .provider-card .p-tag {
+      position: absolute; top: 10px; left: 10px; font-size: 10px; font-weight: 800; padding: 2px 7px;
+      border-radius: 999px; background: var(--success-soft); color: var(--success);
+    }
+    .callout {
+      display: flex; gap: 12px; align-items: flex-start; background: var(--accent-soft);
+      border: 1px solid #d9dcfb; border-radius: 14px; padding: 14px 16px; margin: 10px 0 16px; font-size: 13px; line-height: 1.9;
+    }
+    .callout .callout-icon { font-size: 18px; flex: none; }
+
+    @media (max-width: 640px) {
+      .hero-inner { flex-direction: column; align-items: stretch; }
+      .hero-pills { justify-content: flex-start; }
+    }
+
+    /* ===== Section quick-nav ===== */
+    .section-nav {
+      position: sticky; top: 78px; z-index: 30;
+      display: flex; gap: 6px; overflow-x: auto; padding: 10px 4px 14px;
+      scrollbar-width: thin;
+    }
+    .section-nav a {
+      flex: none; display: inline-flex; align-items: center; gap: 6px;
+      font-size: 12.5px; font-weight: 700; color: var(--muted); text-decoration: none;
+      background: var(--card); border: 1px solid var(--border); border-radius: 999px;
+      padding: 7px 13px; box-shadow: var(--shadow-sm); transition: all .15s;
+    }
+    .section-nav a:hover { color: var(--accent-strong); border-color: #c7cbf5; background: var(--accent-soft); }
+    .section-nav a.active { color: #fff; background: var(--accent-grad); border-color: transparent; }
+    .section-nav::-webkit-scrollbar { height: 5px; }
+    .section-nav::-webkit-scrollbar-thumb { background: var(--border); border-radius: 10px; }
+
+    section.card[id] { scroll-margin-top: 150px; }
+
+    /* ===== Sync status card ===== */
+    .sync-card { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    .sync-info { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .sync-icon { width: 42px; height: 42px; border-radius: 12px; flex: none; background: var(--accent-soft); display:flex; align-items:center; justify-content:center; font-size: 19px; }
+    .sync-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .pill.syncing .dot { background: var(--warn); box-shadow: 0 0 0 3px var(--warn-soft); animation: pulse 1s infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+
+    /* ===== Edit mode banner ===== */
+    .edit-banner {
+      display: none; align-items: center; justify-content: space-between; gap: 10px;
+      background: var(--warn-soft); border: 1px solid #eecf8a; color: var(--warn);
+      border-radius: 12px; padding: 10px 14px; margin-bottom: 14px; font-weight: 700; font-size: 13px;
+    }
+    .edit-banner.show { display: flex; }
+
+    /* ===== Spinner for busy buttons ===== */
+    .spin { display: inline-block; width: 12px; height: 12px; border-radius: 50%; border: 2px solid rgba(255,255,255,.5); border-top-color: #fff; animation: spin .7s linear infinite; }
+    .btn.secondary .spin, .btn.danger .spin { border: 2px solid rgba(79,70,229,.25); border-top-color: var(--accent); }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ===== Cancel button in progress bar ===== */
+    .progress-row { display: none; align-items: center; gap: 10px; margin: 12px 0; }
+    .progress-row.show { display: flex; }
+    .progress-row .progress { display: block; flex: 1; margin: 0; }
+    .progress-label { font-size: 12px; color: var(--muted); font-weight: 700; white-space: nowrap; }
+
+    /* ===== Bulk import tabs ===== */
+    .subtabs { display: flex; gap: 6px; margin-bottom: 10px; }
+    .subtab-btn {
+      border: 1px solid var(--border); background: var(--card-soft); color: var(--muted);
+      border-radius: 10px; padding: 7px 13px; font-size: 12.5px; font-weight: 700; cursor: pointer; font-family: inherit;
+    }
+    .subtab-btn.active { background: var(--accent-grad); color: #fff; border-color: transparent; }
+
+    /* ===== Empty state ===== */
+    .empty-state { text-align: center; padding: 46px 20px; color: var(--muted); }
+    .empty-state .es-icon { font-size: 34px; margin-bottom: 10px; }
+    .empty-state b { color: var(--text); display: block; margin-bottom: 4px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="brand">
+        <div class="brand-icon">📬</div>
+        <div class="brand-text">
+          <h1>Outreach Studio</h1>
+          <p>جست‌وجوی خودکار اساتید با AI · ایمیل شخصی‌سازی‌شده · ارسال واقعی از Gmail · پیگیری خودکار</p>
+        </div>
+      </div>
+      <div class="hero-pills">
+        <span id="pillAi" class="pill"><span class="dot"></span><span id="pillAiText">AI: تنظیم نشده</span></span>
+        <span id="pillSmtp" class="pill"><span class="dot"></span><span id="pillSmtpText">Gmail: تنظیم نشده</span></span>
+        <span id="pillSync" class="pill"><span class="dot"></span><span id="pillSyncText">Sync: آفلاین</span></span>
+      </div>
+    </div>
+    <nav class="section-nav container" id="sectionNav">
+      <a href="#sec-sync">☁️ همگام‌سازی</a>
+      <a href="#sec-settings">⚙️ هوش مصنوعی</a>
+      <a href="#sec-profile">👤 پروفایل</a>
+      <a href="#sec-attach">📎 اتچمنت</a>
+      <a href="#sec-gmail">📤 ارسال</a>
+      <a href="#sec-agent">🔎 جست‌وجوی خودکار</a>
+      <a href="#sec-extract">✨ استخراج</a>
+      <a href="#sec-add">➕ افزودن/ویرایش</a>
+      <a href="#sec-bulk">📥 ورود/خروج گروهی</a>
+      <a href="#sec-log">📋 لاگ</a>
+    </nav>
+  </div>
+
+  <main class="container">
+    <!-- Cloud Sync -->
+    <section class="card sync-card" id="sec-sync">
+      <div class="sync-info">
+        <div class="sync-icon">☁️</div>
+        <div>
+          <h2 style="margin-bottom:2px"><span class="num">1</span>همگام‌سازی روی همه دستگاه‌ها</h2>
+          <p class="muted small" style="margin:0;max-width:520px">
+            وقتی <code>server.py</code> را اجرا می‌کنی، همین سرور علاوه بر ارسال ایمیل، داده‌های استادها را هم روی دیسک نگه می‌دارد.
+            کافیست از هر دستگاه دیگری (گوشی، لپ‌تاپ دیگر) همین آدرس سرور (مثلاً <code>http://192.168.x.x:8787</code> به‌جای <code>127.0.0.1</code>) را در مرورگر باز کنی — همان جدول و همان داده‌ها را می‌بینی.
+          </p>
+          <p class="small" id="syncMeta" style="margin:6px 0 0"></p>
+        </div>
+      </div>
+      <div class="sync-actions">
+        <button id="syncNowBtn" class="btn secondary">🔄 همگام‌سازی الان</button>
+        <label class="checkbox-label" style="margin:0">
+          <input type="checkbox" id="autoSync" checked />
+          خودکار
+        </label>
+      </div>
+      <div id="syncStatus" class="status" style="flex-basis:100%"></div>
+    </section>
+
+    <!-- Settings -->
+    <section class="card" id="sec-settings">
+      <h2><span class="num">2</span>تنظیمات هوش مصنوعی (سازگار با هر API از نوع OpenAI)</h2>
+      <p class="muted small">
+        فقط به OpenRouter محدود نیست؛ هر آدرس (Base URL) که API-اش سازگار با فرمت OpenAI/Chat Completions باشد
+        اینجا کار می‌کند — مستقیم به OpenRouter، Google Gemini، Groq، یا یک مدل local (LM Studio/Ollama) وصل شو.
+      </p>
+
+      <div class="callout">
+        <div class="callout-icon">💡</div>
+        <div>
+          <b>دربارهٔ «کلید API رایگان و همیشگی»:</b> من نمی‌تونم یک کلید واقعی و کارکن جای خودم اینجا بذارم — چون
+          چنین چیزی (سرویس واقعاً بی‌محدودیت و بدون نیاز به هیچ ثبت‌نامی) وجود نداره و نباید یک کلید ساختگی
+          هم بذارم که کار نکنه. اما یک راه‌حل واقعی و پایدار گذاشتم: سه گزینهٔ رایگان زیر رو انتخاب کن، در ۱ تا ۲
+          دقیقه یک کلید رایگان (بدون کارت بانکی) بگیر، پیستش کن و ذخیره کن. اگر یکی محدودیت خورد، با یک کلیک به
+          گزینهٔ بعدی سوییچ می‌کنی — دیگه هیچ‌وقت گیر نمی‌افتی.
+        </div>
+      </div>
+
+      <div class="provider-grid" id="providerGrid">
+        <div class="provider-card active" data-preset="openrouter">
+          <span class="p-tag">پیشنهادی</span>
+          <div class="p-title">🧭 OpenRouter (روتر رایگان)</div>
+          <div class="p-desc">یک کلید، ده‌ها مدل رایگان (Qwen, Llama, DeepSeek, Gemini…). خودش مدل رایگانِ در دسترس رو انتخاب می‌کند.</div>
+        </div>
+        <div class="provider-card" data-preset="gemini">
+          <div class="p-title">✨ Google Gemini</div>
+          <div class="p-desc">سطح رایگان رسمی گوگل با محدودیت روزانهٔ نسبتاً بالا. کلید از AI Studio.</div>
+        </div>
+        <div class="provider-card" data-preset="groq">
+          <div class="p-title">⚡ Groq</div>
+          <div class="p-desc">مدل‌های متن‌باز (Llama 3.3 و…) با سرعت پاسخ بسیار بالا؛ رایگان.</div>
+        </div>
+        <div class="provider-card" data-preset="local">
+          <div class="p-title">🖥️ Local (Ollama)</div>
+          <div class="p-desc">روی سیستم خودت، آفلاین، بدون کلید و بدون هیچ محدودیتی — نیاز به نصب Ollama دارد.</div>
+        </div>
+      </div>
+
+      <div class="grid">
+        <label>API Key<input id="apiKey" type="password" placeholder="کلید رایگانی که از سایت provider گرفتی" /></label>
+        <label>Base URL<input id="baseUrl" value="https://openrouter.ai/api/v1" /></label>
+        <label>Model<input id="model" list="modelList" placeholder="مثلاً openrouter/free" />
+          <datalist id="modelList">
+            <option value="openrouter/free"></option>
+            <option value="openrouter/auto"></option>
+            <option value="qwen/qwen3-coder:free"></option>
+            <option value="deepseek/deepseek-r1:free"></option>
+            <option value="meta-llama/llama-3.3-70b-instruct:free"></option>
+            <option value="google/gemini-2.0-flash-exp:free"></option>
+            <option value="anthropic/claude-opus-4.1"></option>
+            <option value="anthropic/claude-sonnet-4.5"></option>
+            <option value="openai/gpt-4.1"></option>
+            <option value="gemini-2.5-flash"></option>
+            <option value="gemini-2.0-flash"></option>
+            <option value="llama-3.3-70b-versatile"></option>
+          </datalist>
+        </label>
+        <label>Temperature<input id="temperature" type="number" min="0" max="2" step="0.1" value="0.7" /></label>
+        <label>Max tokens<input id="maxTokens" type="number" min="100" step="100" value="1200" /></label>
+        <label>همزمانی (چند ایمیل هم‌زمان)<input id="concurrency" type="number" min="1" max="10" step="1" value="3" /></label>
+        <label>فاصله بین دسته‌ها (ms)<input id="delayMs" type="number" min="0" step="100" value="400" /></label>
+        <label>Email language
+          <select id="emailLanguage">
+            <option value="auto">Auto</option>
+            <option value="en">English</option>
+            <option value="fa">Persian</option>
+          </select>
+        </label>
+        <label>پیگیری خودکار بعد از (روز)<input id="followUpDays" type="number" min="1" step="1" value="6" /></label>
+      </div>
+      <label>Outreach goal / instruction
+        <textarea id="outreachGoal" rows="3">I am a motivated student/researcher seeking a Master's (M.Sc.) position. Write a personalized, concise email to the professor, mentioning their research and asking about available positions. Include a polite sign-off.</textarea>
+      </label>
+      <div class="row">
+        <button id="saveSettings" class="btn">💾 ذخیره تنظیمات</button>
+        <button id="testApi" class="btn secondary">🧪 تست API</button>
+        <button id="loadModels" class="btn secondary">🔄 دریافت مدل‌ها</button>
+        <a id="getKeyLink" class="btn secondary" href="https://openrouter.ai/keys" target="_blank" rel="noopener">🔑 گرفتن کلید رایگان</a>
+        <span id="apiStatus" class="muted"></span>
+      </div>
+      <p class="section-hint" id="providerHint" style="margin-top:10px">
+        فعلاً روی <b>OpenRouter</b> هستی: وارد openrouter.ai شو → ثبت‌نام رایگان (بدون کارت) → Keys → Create Key → همون را اینجا در API Key بچسبان.
+      </p>
+    </section>
+
+    <!-- Profile -->
+    <section class="card" id="sec-profile">
+      <h2><span class="num">3</span>پروفایل / رزومه</h2>
+      <p class="muted">این متن توسط AI برای شخصی‌سازی ایمیل‌ها استفاده می‌شود.</p>
+      <textarea id="profile" rows="8" placeholder="نام، رشته، دانشگاه، مهارت‌ها، مقالات، پروژه‌ها..."></textarea>
+      <div class="row">
+        <button id="saveProfile" class="btn">💾 ذخیره پروفایل</button>
+        <span id="profileStatus" class="muted"></span>
+      </div>
+    </section>
+
+    <!-- Attachments -->
+    <section class="card" id="sec-attach">
+      <h2><span class="num">4</span>اتچمنت‌های همیشگی</h2>
+      <p class="muted">
+        این فایل‌ها <b>یک بار</b> آپلود می‌شوند و همیشه همراه ایمیل‌ها ارسال می‌شوند.
+        <br />مثلاً: CV.pdf و SOP.pdf یا Transcript.pdf
+      </p>
+      <div class="grid">
+        <div class="attachment-box">
+          <label>فایل 1 (مثلاً CV)
+            <input type="file" id="attach1Input" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg" />
+          </label>
+          <div id="attach1Info" class="file-info">فایلی آپلود نشده</div>
+          <button id="removeAttach1" class="btn small danger" style="margin-top:6px">حذف</button>
+        </div>
+        <div class="attachment-box">
+          <label>فایل 2 (مثلاً SOP / Transcript)
+            <input type="file" id="attach2Input" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg" />
+          </label>
+          <div id="attach2Info" class="file-info">فایلی آپلود نشده</div>
+          <button id="removeAttach2" class="btn small danger" style="margin-top:6px">حذف</button>
+        </div>
+      </div>
+      <label class="checkbox-label">
+        <input type="checkbox" id="alwaysAttach" checked />
+        همیشه این فایل‌ها به ایمیل‌ها attach شوند
+      </label>
+      <div id="attachStatus" class="status"></div>
+    </section>
+
+    <!-- Gmail SMTP (no Google Cloud API needed) -->
+    <section class="card" id="sec-gmail">
+      <h2><span class="num">5</span>ارسال خودکار با Gmail (بدون نیاز به Google API)</h2>
+      <p class="muted">
+        این نسخه به‌جای Gmail API و OAuth از یک سرور محلی کوچک (server.py) استفاده می‌کند که با
+        <b>App Password</b> جیمیل، ایمیل را مستقیماً از طریق SMTP ارسال می‌کند. نیازی به ساخت پروژه در
+        Google Cloud Console نیست.
+        <br />
+        <a href="#" id="toggleGuide">📖 راهنمای راه‌اندازی (۲ دقیقه)</a>
+      </p>
+      <div id="gmailGuide" class="guide hidden">
+        1. اول باید روی گوگل‌اکانتت «تایید دومرحله‌ای (2-Step Verification)» را فعال کنی.<br/>
+        2. برو به <a href="https://myaccount.google.com/apppasswords" target="_blank" rel="noopener">myaccount.google.com/apppasswords</a><br/>
+        3. یک App Password جدید بساز (اسمش مهم نیست، مثلاً Outreach) و کد ۱۶ رقمی را کپی کن.<br/>
+        4. فایل <code>server.py</code> (کنار همین HTML) را اجرا کن: <code>python server.py</code><br/>
+        5. آدرس سرور، جیمیلت، و همون App Password را همین‌جا وارد و ذخیره کن.<br/>
+        6. ⚠️ این App Password فقط روی همین کامپیوتر تو (در فایل تنظیمات سرور) نگه داشته می‌شود، جایی ارسال نمی‌شود.
+      </div>
+      <div class="grid">
+        <label>آدرس سرور محلی<input id="smtpServerUrl" value="http://127.0.0.1:8787" /></label>
+        <label>ایمیل Gmail<input id="smtpUser" type="email" placeholder="you@gmail.com" /></label>
+        <label>App Password (۱۶ رقمی)<input id="smtpPass" type="password" placeholder="xxxx xxxx xxxx xxxx" /></label>
+      </div>
+      <div class="row">
+        <button id="smtpSave" class="btn">💾 ذخیره تنظیمات ارسال</button>
+        <button id="gmailTest" class="btn secondary">🧪 تست ارسال به خودم</button>
+        <button id="sendAllPrepared" class="btn secondary">📤 ارسال همه Prepared</button>
+        <button id="saveAllDrafts" class="btn secondary">📝 ذخیره همه به‌عنوان Draft</button>
+      </div>
+      <label class="checkbox-label">
+        <input type="checkbox" id="autoSendAfterGenerate" />
+        ارسال خودکار بلافاصله بعد از تولید ایمیل
+      </label>
+      <div id="gmailStatus" class="status"></div>
+      <p class="muted small" id="gmailAccount"></p>
+    </section>
+
+    <!-- AI Agent: autonomous professor finder -->
+    <section class="card" id="sec-agent">
+      <h2><span class="num">6</span>پیدا کردن خودکار اساتید (AI Agent)</h2>
+      <p class="section-hint">
+        اسم دانشگاه و حوزهٔ پژوهشی را بده؛ مدل با قابلیت جست‌وجوی وب (پلاگین Online در OpenRouter) خودش
+        صفحهٔ دانشکده را پیدا می‌کند، لیست اساتید مرتبط را استخراج می‌کند و مستقیم به جدول اضافه می‌کند —
+        دیگر نیازی به paste دستی متن نیست. توجه: ایمیل‌های استخراج‌شده را قبل از ارسال بررسی کن، چون مدل ممکن است اشتباه کند.
+      </p>
+      <div class="grid">
+        <label>دانشگاه*<input id="agentUniversity" placeholder="e.g. RWTH Aachen University" /></label>
+        <label>حوزهٔ پژوهشی / کلیدواژه<input id="agentField" placeholder="e.g. malware analysis, GNN, LLM security" /></label>
+        <label>تعداد اساتید<input id="agentCount" type="number" min="1" max="15" value="6" /></label>
+      </div>
+      <label>دستور اضافه (اختیاری)
+        <textarea id="agentExtra" rows="2" placeholder="مثلاً: فقط اساتیدی که دانشجوی ارشد/دکتری می‌پذیرند، یا فقط دانشکدهٔ کامپیوتر"></textarea>
+      </label>
+      <div class="row">
+        <button id="agentSearchBtn" class="btn">🤖 جست‌وجو و افزودن به جدول</button>
+        <span class="muted small">مدل باید از جست‌وجوی وب پشتیبانی کند (خودکار با پسوند <code>:online</code> فعال می‌شود)</span>
+      </div>
+      <div id="agentStatus" class="status"></div>
+    </section>
+
+    <!-- AI Extract -->
+    <section class="card" id="sec-extract">
+      <h2><span class="num">7</span>استخراج از متن</h2>
+      <p class="muted">متن پروفایل استاد را paste کنید تا فیلدها استخراج شوند.</p>
+      <textarea id="extractInput" rows="6" placeholder="Professor ..."></textarea>
+      <div class="row">
+        <button id="extractBtn" class="btn">✨ استخراج و پر کردن فرم</button>
+        <button id="extractAddBtn" class="btn secondary">➕ استخراج و افزودن مستقیم</button>
+      </div>
+      <div id="extractStatus" class="status"></div>
+    </section>
+
+    <!-- Add professor -->
+    <section class="card" id="sec-add">
+      <h2><span class="num">8</span>افزودن / ویرایش استاد</h2>
+      <div class="edit-banner" id="editBanner">
+        <span>✏️ در حال ویرایش <b id="editBannerName"></b> هستی — تغییرات با «ذخیرهٔ تغییرات» ثبت می‌شود.</span>
+        <button type="button" id="cancelEditBtn" class="btn small secondary">لغو ویرایش</button>
+      </div>
+      <form id="addForm">
+        <input type="hidden" id="f_id" value="" />
+        <div class="grid">
+          <label>نام*<input id="f_name" required /></label>
+          <label>ایمیل<input id="f_email" type="email" /></label>
+          <label>دانشگاه<input id="f_university" /></label>
+          <label>دانشکده / گروه<input id="f_department" /></label>
+          <label>سمت<input id="f_position" placeholder="Professor, Associate Professor..." /></label>
+          <label>اولویت
+            <select id="f_priority"><option value="S">S</option><option value="A">A</option><option value="B" selected>B</option></select>
+          </label>
+          <label>وضعیت
+            <select id="f_status">
+              <option value="Not started" selected>Not started</option>
+              <option value="Prepared">Prepared</option>
+              <option value="Sent">Sent</option>
+              <option value="Replied">Replied</option>
+              <option value="Declined">Declined</option>
+              <option value="Accepted">Accepted</option>
+            </select>
+          </label>
+          <label>لینک پروفایل<input id="f_url" /></label>
+        </div>
+        <label>علایق پژوهشی<textarea id="f_research" rows="2"></textarea></label>
+        <label>یادداشت<textarea id="f_notes" rows="2"></textarea></label>
+        <div class="row">
+          <button type="submit" id="addFormSubmitBtn" class="btn">➕ افزودن</button>
+          <button type="button" id="resetForm" class="btn secondary">پاک کردن فرم</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Bulk -->
+    <section class="card" id="sec-bulk">
+      <h2><span class="num">9</span>ورود / خروج گروهی</h2>
+      <p class="section-hint">متن را paste کن یا مستقیم فایل CSV/JSON آپلود کن. ستون‌های مجاز: <code>name,email,university,department,position,research,priority,status,notes,url</code></p>
+      <textarea id="bulkInput" rows="6" placeholder="CSV با هدر: name,email,university,department,position,research,priority,status,notes,url&#10;یا یک آرایهٔ JSON مثل [{&quot;name&quot;:&quot;...&quot;,&quot;email&quot;:&quot;...&quot;}]"></textarea>
+      <div class="row">
+        <button id="bulkImport" class="btn">📥 وارد کردن از متن بالا</button>
+        <label class="btn secondary">📄 آپلود فایل CSV/JSON<input id="bulkFileInput" type="file" accept=".csv,.json,text/csv,application/json" hidden /></label>
+        <button id="loadSample" class="btn secondary">دادهٔ نمونه</button>
+      </div>
+      <div id="bulkStatus" class="status"></div>
+      <div class="row" style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border-soft)">
+        <button id="exportJson" class="btn secondary">💾 پشتیبان JSON</button>
+        <label class="btn secondary">♻️ بازیابی JSON<input id="importJson" type="file" accept="application/json" hidden /></label>
+        <button id="exportCsvBtn" class="btn secondary">📄 خروجی CSV</button>
+      </div>
+    </section>
+
+    <!-- Outreach log -->
+    <section class="card" id="sec-log">
+      <h2><span class="num">10</span>Outreach Log</h2>
+      <div class="stats" id="stats"></div>
+      <div class="toolbar">
+        <input id="search" placeholder="جستجو..." />
+        <select id="filterPriority">
+          <option value="">همه اولویت‌ها</option>
+          <option value="S">S</option><option value="A">A</option><option value="B">B</option>
+        </select>
+        <select id="filterStatus">
+          <option value="">همه وضعیت‌ها</option>
+          <option value="Not started">Not started</option>
+          <option value="Prepared">Prepared</option>
+          <option value="Sent">Sent</option>
+          <option value="Replied">Replied</option>
+          <option value="Declined">Declined</option>
+          <option value="Accepted">Accepted</option>
+        </select>
+        <button id="generatePending" class="btn">⚡ تولید همهٔ در انتظار</button>
+        <button id="sendAllPrepared2" class="btn secondary">📤 ارسال همه Prepared</button>
+        <button id="saveAllDrafts2" class="btn secondary">📝 Draft همه</button>
+        <button id="openAllGmail" class="btn secondary">📧 باز کردن همه در Gmail</button>
+        <button id="copySheet" class="btn secondary">📋 کپی برای Sheets</button>
+        <button id="exportExcel" class="btn secondary">📊 خروجی Excel</button>
+        <button id="clearAll" class="btn danger">🗑 حذف همه</button>
+      </div>
+      <div class="progress-row" id="progressRow">
+        <span class="progress-label" id="progressLabel">0 / 0</span>
+        <div class="progress" id="progressWrap" style="display:block"><div id="progressBar"></div></div>
+        <button id="cancelOpBtn" class="btn small danger">⏹ لغو</button>
+      </div>
+      <div id="statusMsg" class="status"></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th><th>استاد / دانشگاه</th><th>ایمیل</th><th>پژوهش</th>
+              <th>اولویت</th><th>وضعیت</th><th>ایمیل تولیدشده</th><th>عملیات</th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Email modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <h3 id="modalTitle">Email</h3>
+      <label>Subject<input id="modalSubject" /></label>
+      <label>Body<textarea id="modalBody" rows="14"></textarea></label>
+      <div class="row">
+        <button id="modalSave" class="btn">💾 ذخیره</button>
+        <button id="modalCopy" class="btn secondary">📋 کپی</button>
+        <button id="modalRegenerate" class="btn secondary">✨ تولید مجدد</button>
+        <button id="modalSend" class="btn">📤 ارسال خودکار</button>
+        <button id="modalDraft" class="btn secondary">📝 ذخیره Draft</button>
+      </div>
+      <div class="email-buttons">
+        <a id="modalGmail" class="btn secondary" href="#" target="_blank" rel="noopener">✉️ Gmail Web</a>
+        <a id="modalOutlook" class="btn secondary" href="#" target="_blank" rel="noopener">📧 Outlook</a>
+        <a id="modalMailto" class="btn secondary" href="#" target="_blank" rel="noopener">📬 Mail App</a>
+      </div>
+      <div class="row">
+        <button id="modalClose" class="btn danger">بستن</button>
+      </div>
+      <div id="modalStatus" class="status"></div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const $ = (s) => document.querySelector(s);
+      const $$ = (s) => Array.from(document.querySelectorAll(s));
+
+      const LS = {
+        settings: "outreach_openrouter_settings_v5",
+        profile: "outreach_profile_v5",
+        profs: "outreach_profs_v5",
+        smtp: "outreach_smtp_settings_v6",
+        agent: "outreach_agent_settings_v1",
+      };
+
+      const STATUSES = ["Not started","Prepared","Sent","Replied","Declined","Accepted"];
+      const PRIORITIES = ["S","A","B"];
+
+      let professors = [];
+      let profile = "";
+      let currentId = null;
+      let editingId = null;
+
+      // Cancellation for bulk operations (generate-all / send-all / agent search)
+      let cancelRequested = false;
+      let opAbortController = null;
+
+      let settings = {
+        apiKey: "", baseUrl: "https://openrouter.ai/api/v1", model: "openrouter/free", provider: "openrouter",
+        temperature: 0.7, maxTokens: 1200, delayMs: 400, concurrency: 3, emailLanguage: "auto", outreachGoal: "",
+        followUpDays: 6,
+      };
+
+      const PROVIDER_PRESETS = {
+        openrouter: {
+          baseUrl: "https://openrouter.ai/api/v1", model: "openrouter/free",
+          keyUrl: "https://openrouter.ai/keys",
+          hint: 'فعلاً روی <b>OpenRouter</b> هستی: وارد openrouter.ai شو → ثبت‌نام رایگان (بدون کارت) → Keys → Create Key → همون را اینجا در API Key بچسبان. مدل <code>openrouter/free</code> خودش هر بار یکی از مدل‌های رایگان در دسترس (Qwen، Llama، DeepSeek و…) را انتخاب می‌کند.',
+        },
+        gemini: {
+          baseUrl: "https://generativelanguage.googleapis.com/v1beta", model: "gemini-flash-latest",
+          keyUrl: "https://aistudio.google.com/apikey",
+          hint: 'فعلاً روی <b>Google Gemini</b> هستی: وارد aistudio.google.com شو → با اکانت گوگل وارد شو → Get API Key → کلید رایگان را اینجا بچسبان. این نسخه مستقیماً از API اصلی Gemini (generateContent) استفاده می‌کند، نه لایهٔ سازگار با OpenAI.',
+        },
+        groq: {
+          baseUrl: "https://api.groq.com/openai/v1", model: "llama-3.3-70b-versatile",
+          keyUrl: "https://console.groq.com/keys",
+          hint: 'فعلاً روی <b>Groq</b> هستی: وارد console.groq.com شو → ثبت‌نام رایگان → API Keys → Create → کلید را اینجا بچسبان. سرعت پاسخ Groq معمولاً از بقیه بیشتر است.',
+        },
+        local: {
+          baseUrl: "http://localhost:11434/v1", model: "llama3.1",
+          keyUrl: "https://ollama.com/download",
+          hint: 'فعلاً روی <b>Local (Ollama)</b> هستی: Ollama را نصب کن، <code>ollama pull llama3.1</code> را اجرا کن، سرورش به‌صورت خودکار روی همین آدرس بالا می‌آید. نیازی به API Key نیست (هر متنی داخل فیلد بگذار).',
+        },
+      };
+
+      let smtpSettings = { serverUrl: "http://127.0.0.1:8787", user: "", pass: "" };
+
+      let agentSettings = { university: "", field: "", count: 6, extra: "" };
+
+      // ===== IndexedDB for attachments =====
+      const DB_NAME = "outreach_attachments";
+      const STORE = "files";
+
+      function openDB() {
+        return new Promise((resolve, reject) => {
+          const req = indexedDB.open(DB_NAME, 1);
+          req.onupgradeneeded = (e) => {
+            const db = e.target.result;
+            if (!db.objectStoreNames.contains(STORE)) {
+              db.createObjectStore(STORE);
+            }
+          };
+          req.onsuccess = () => resolve(req.result);
+          req.onerror = () => reject(req.error);
+        });
+      }
+
+      async function saveFileDB(key, file) {
+        const db = await openDB();
+        return new Promise((resolve, reject) => {
+          const tx = db.transaction(STORE, "readwrite");
+          tx.objectStore(STORE).put(file, key);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        });
+      }
+
+      async function getFileDB(key) {
+        const db = await openDB();
+        return new Promise((resolve, reject) => {
+          const tx = db.transaction(STORE, "readonly");
+          const req = tx.objectStore(STORE).get(key);
+          req.onsuccess = () => resolve(req.result);
+          req.onerror = () => reject(req.error);
+        });
+      }
+
+      async function deleteFileDB(key) {
+        const db = await openDB();
+        return new Promise((resolve, reject) => {
+          const tx = db.transaction(STORE, "readwrite");
+          tx.objectStore(STORE).delete(key);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        });
+      }
+
+      async function getAttachmentsForSend() {
+        if (!$("#alwaysAttach").checked) return [];
+        const files = [];
+        for (const key of ["attach1", "attach2"]) {
+          const f = await getFileDB(key);
+          if (f) {
+            const base64 = await fileToBase64(f);
+            files.push({ name: f.name, data: base64 });
+          }
+        }
+        return files;
+      }
+
+      function fileToBase64(file) {
+        return new Promise((resolve, reject) => {
+          const r = new FileReader();
+          r.onload = () => {
+            const str = r.result;
+            const idx = str.indexOf(",");
+            resolve(idx >= 0 ? str.slice(idx + 1) : str);
+          };
+          r.onerror = reject;
+          r.readAsDataURL(file);
+        });
+      }
+
+      async function refreshAttachmentUI() {
+        for (let i = 1; i <= 2; i++) {
+          const key = `attach${i}`;
+          const file = await getFileDB(key);
+          const info = $(`#attach${i}Info`);
+          if (file) {
+            info.textContent = `✅ ${file.name} (${(file.size / 1024).toFixed(1)} KB)`;
+            info.classList.add("has-file");
+          } else {
+            info.textContent = "فایلی آپلود نشده";
+            info.classList.remove("has-file");
+          }
+        }
+      }
+
+      function updateHeroPills() {
+        const pAi = $("#pillAi");
+        const pAiT = $("#pillAiText");
+        if (settings.apiKey || settings.provider === "local") {
+          pAi.className = "pill ok";
+          pAiT.textContent = `AI: ${settings.provider || "تنظیم شده"}`;
+        } else {
+          pAi.className = "pill bad";
+          pAiT.textContent = "AI: بدون کلید";
+        }
+
+        const pS = $("#pillSmtp");
+        const pST = $("#pillSmtpText");
+        if (smtpSettings.user && smtpSettings.pass) {
+          pS.className = "pill ok";
+          pST.textContent = `Gmail: ${smtpSettings.user.split('@')[0]}`;
+        } else {
+          pS.className = "pill bad";
+          pST.textContent = "Gmail: تنظیم نشده";
+        }
+      }
+
+      // ===== Native Gemini call (uses generateContent + X-goog-api-key, like Google's own curl examples) =====
+      async function callGeminiNative(messages, signal) {
+        if (!settings.apiKey) {
+          throw new Error("کلید API وارد نشده است.");
+        }
+        const model = (settings.model || "gemini-flash-latest").trim();
+        const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
+
+        // Gemini has no "system" role in contents — system messages become systemInstruction,
+        // and "assistant" becomes "model".
+        const systemText = messages.filter(m => m.role === "system").map(m => m.content).join("\n\n");
+        const contents = messages
+          .filter(m => m.role !== "system")
+          .map(m => ({
+            role: m.role === "assistant" ? "model" : "user",
+            parts: [{ text: m.content }],
+          }));
+
+        const body = {
+          contents,
+          generationConfig: {
+            temperature: settings.temperature,
+            maxOutputTokens: settings.maxTokens,
+          },
+        };
+        if (systemText) {
+          body.systemInstruction = { parts: [{ text: systemText }] };
+        }
+
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "X-goog-api-key": settings.apiKey,
+          },
+          body: JSON.stringify(body),
+          signal,
+        });
+
+        if (!res.ok) {
+          let msg = `HTTP ${res.status}`;
+          try {
+            const data = await res.json();
+            msg = data.error?.message || JSON.stringify(data);
+          } catch { try { msg = await res.text(); } catch {} }
+          throw new Error(msg);
+        }
+
+        const data = await res.json();
+        const candidate = data.candidates?.[0];
+        if (!candidate) {
+          const blockReason = data.promptFeedback?.blockReason;
+          throw new Error(blockReason ? `پاسخ مسدود شد: ${blockReason}` : "پاسخی از Gemini دریافت نشد.");
+        }
+        return (candidate.content?.parts || []).map(p => p.text || "").join("");
+      }
+
+      // ===== Base API functions with OpenRouter vs Other Provider logic fixed =====
+      async function callOpenRouter(messages, signal) {
+        if (settings.provider === "gemini") return callGeminiNative(messages, signal);
+        if (!settings.apiKey && settings.provider !== "local") {
+          throw new Error("کلید API وارد نشده است.");
+        }
+        const endpoint = settings.baseUrl.replace(/\/+$/, "") + "/chat/completions";
+        const referer = window.location.href.startsWith("http") ? window.location.href : "https://outreach-studio.local";
+        
+        // Check if provider is OpenRouter
+        const isOpenRouter = settings.baseUrl?.includes("openrouter.ai");
+
+        const requestBody = {
+          model: settings.model,
+          messages,
+          temperature: settings.temperature,
+          max_tokens: settings.maxTokens,
+        };
+
+        // ONLY attach plugins array if using OpenRouter to avoid errors on Groq / Gemini / standard OpenAI endpoints
+        if (isOpenRouter) {
+          requestBody.plugins = [{ id: "web", max_results: 6 }];
+        }
+
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Authorization": `Bearer ${settings.apiKey}`,
+            "HTTP-Referer": referer,
+            "X-Title": "Outreach Log & AI Assistant",
+          },
+          body: JSON.stringify(requestBody),
+          signal,
+        });
+
+        if (!res.ok) {
+          let msg = `HTTP ${res.status}`;
+          try {
+            const data = await res.json();
+            msg = data.error?.message || data.message || JSON.stringify(data);
+          } catch { try { msg = await res.text(); } catch {} }
+          throw new Error(msg);
+        }
+
+        const data = await res.json();
+        return data.choices?.[0]?.message?.content ?? "";
+      }
+
+      async function callOpenRouterJSON(messages, maxRetries = 2, signal) {
+        let lastError;
+        let currentMessages = [...messages];
+        for (let attempt = 0; attempt <= maxRetries; attempt++) {
+          try {
+            const content = await callOpenRouter(currentMessages, signal);
+            return extractJSON(content);
+          } catch (err) {
+            if (err?.name === "AbortError") throw err;
+            lastError = err;
+            if (attempt < maxRetries) {
+              currentMessages = [
+                ...currentMessages,
+                { role: "assistant", content: "I apologize for the formatting error." },
+                { role: "user", content: "Your previous response was not valid JSON. Return ONLY raw JSON. Start with { or [ and end with } or ]. No markdown, no code fences, no explanation." },
+              ];
+            }
+          }
+        }
+        throw lastError;
+      }
+
+      async function callOpenRouterOnline(messages) {
+        if (settings.provider === "gemini") return callGeminiNative(messages);
+        if (!settings.apiKey && settings.provider !== "local") {
+          throw new Error("کلید API وارد نشده است.");
+        }
+        const endpoint = settings.baseUrl.replace(/\/+$/, "") + "/chat/completions";
+        let onlineModel = settings.model;
+        if (!onlineModel.includes(":online") && settings.baseUrl.includes("openrouter.ai")) {
+          onlineModel = onlineModel + ":online";
+        }
+        const referer = window.location.href.startsWith("http") ? window.location.href : "https://outreach-studio.local";
+        
+        const isOpenRouter = settings.baseUrl?.includes("openrouter.ai");
+
+        const requestBody = {
+          model: onlineModel,
+          messages,
+          temperature: settings.temperature,
+          max_tokens: settings.maxTokens,
+        };
+
+        if (isOpenRouter) {
+          requestBody.plugins = [{ id: "web", max_results: 6 }];
+        }
+
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Authorization": `Bearer ${settings.apiKey}`,
+            "HTTP-Referer": referer,
+            "X-Title": "Outreach Log & AI Assistant",
+          },
+          body: JSON.stringify(requestBody),
+        });
+
+        if (!res.ok) {
+          let msg = `HTTP ${res.status}`;
+          try {
+            const data = await res.json();
+            msg = data.error?.message || data.message || JSON.stringify(data);
+          } catch { try { msg = await res.text(); } catch {} }
+          if (/not.*(found|support).*online|no endpoints/i.test(msg)) {
+            msg += "\n(این مدل ظاهراً از جست‌وجوی وب پشتیبانی نمی‌کند — یک مدل دیگر مثل openai/gpt-4.1 یا anthropic/claude-sonnet-4.5 امتحان کنید.)";
+          }
+          throw new Error(msg);
+        }
+
+        const data = await res.json();
+        return data.choices?.[0]?.message?.content ?? "";
+      }
+
+      let lastRawAIResponse = "";
+
+      async function callOpenRouterOnlineJSON(messages, maxRetries = 2) {
+        let lastError;
+        let currentMessages = [...messages];
+        for (let attempt = 0; attempt <= maxRetries; attempt++) {
+          try {
+            const content = await callOpenRouterOnline(currentMessages);
+            lastRawAIResponse = content;
+            return extractJSON(content);
+          } catch (err) {
+            lastError = err;
+            if (attempt < maxRetries) {
+              currentMessages = [
+                ...currentMessages,
+                { role: "assistant", content: "I apologize for the formatting error." },
+                { role: "user", content: "Your previous response was not valid JSON. Return ONLY raw JSON. Start with [ and end with ]. No markdown, no code fences, no explanation." },
+              ];
+            }
+          }
+        }
+        throw lastError;
+      }
+
+      function extractJSON(text) {
+        try { return JSON.parse(text); } catch {}
+        const match = text.match(/```(?:json)?\s*([\s\S]*?)\s*```/);
+        if (match) {
+          try { return JSON.parse(match[1]); } catch {}
+        }
+        const firstArr = text.indexOf("[");
+        const lastArr = text.lastIndexOf("]");
+        if (firstArr !== -1 && lastArr > firstArr) {
+          try { return JSON.parse(text.substring(firstArr, lastArr + 1)); } catch {}
+        }
+        const firstObj = text.indexOf("{");
+        const lastObj = text.lastIndexOf("}");
+        if (firstObj !== -1 && lastObj > firstObj) {
+          try { return JSON.parse(text.substring(firstObj, lastObj + 1)); } catch {}
+        }
+        throw new Error("امکان استخراج JSON معتبر از پاسخ AI وجود نداشت.");
+      }
+
+      // Local storage init
+      function loadAll() {
+        try {
+          const s = localStorage.getItem(LS.settings);
+          if (s) settings = { ...settings, ...JSON.parse(s) };
+          const p = localStorage.getItem(LS.profile);
+          if (p !== null) profile = p;
+          const pr = localStorage.getItem(LS.profs);
+          if (pr) professors = JSON.parse(pr);
+          const sm = localStorage.getItem(LS.smtp);
+          if (sm) smtpSettings = { ...smtpSettings, ...JSON.parse(sm) };
+          const ag = localStorage.getItem(LS.agent);
+          if (ag) agentSettings = { ...agentSettings, ...JSON.parse(ag) };
+        } catch (e) {
+          console.error(e);
+        }
+      }
+
+      function saveProfs() {
+        localStorage.setItem(LS.profs, JSON.stringify(professors));
+        renderTable();
+        renderStats();
+        schedulePush();
+      }
+
+      // ===== Cloud Sync (shared server.py storage — same data on every device) =====
+      // Uses the same local server as the Gmail SMTP backend (server.py). Any device that
+      // opens this HTML from that server's address (e.g. http://192.168.x.x:8787) shares
+      // the exact same professors/profile data, because it's stored on the server's disk
+      // instead of just this browser's localStorage.
+      let pushTimer = null;
+      let syncReachable = false;
+
+      function getServerBase() {
+        const url = (smtpSettings.serverUrl || "").trim().replace(/\/+$/, "");
+        return url || null;
+      }
+
+      function updateSyncPill(state) {
+        // state: "on" | "off" | "syncing"
+        const pill = $("#pillSync");
+        const text = $("#pillSyncText");
+        if (!pill || !text) return;
+        pill.className = "pill";
+        if (state === "on") { pill.classList.add("ok"); text.textContent = "Sync: متصل"; }
+        else if (state === "syncing") { pill.classList.add("syncing"); text.textContent = "Sync: در حال..."; }
+        else { pill.classList.add("bad"); text.textContent = "Sync: آفلاین"; }
+        const meta = $("#syncMeta");
+        if (meta) {
+          const base = getServerBase();
+          meta.textContent = base
+            ? `آدرس سرور فعلی: ${base}${syncReachable ? " — متصل ✅" : " — در دسترس نیست ❌ (ابتدا server.py را اجرا کن)"}`
+            : "برای فعال‌سازی، آدرس سرور را در بخش «ارسال با Gmail» وارد و ذخیره کن.";
+        }
+      }
+
+      async function pullFromServer(silent) {
+        const base = getServerBase();
+        if (!base) { syncReachable = false; updateSyncPill("off"); return false; }
+        if (!silent) updateSyncPill("syncing");
+        try {
+          const res = await fetch(`${base}/api/data`, { method: "GET" });
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          const data = await res.json();
+          syncReachable = true;
+          if (data && Array.isArray(data.professors)) {
+            // Server is the shared source of truth once reachable.
+            professors = data.professors;
+            localStorage.setItem(LS.profs, JSON.stringify(professors));
+          }
+          if (data && typeof data.profile === "string" && data.profile) {
+            profile = data.profile;
+            localStorage.setItem(LS.profile, profile);
+            const profEl = $("#profile");
+            if (profEl) profEl.value = profile;
+          }
+          renderTable();
+          renderStats();
+          updateSyncPill("on");
+          if (!silent) setStatus("#syncStatus", "✅ داده‌ها از سرور دریافت شد.", "success");
+          return true;
+        } catch (e) {
+          syncReachable = false;
+          updateSyncPill("off");
+          if (!silent) setStatus("#syncStatus", `❌ اتصال به سرور برقرار نشد: ${e.message}`, "error");
+          return false;
+        }
+      }
+
+      async function pushToServer(silent) {
+        const base = getServerBase();
+        if (!base) return false;
+        try {
+          const res = await fetch(`${base}/api/data`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ professors, profile }),
+          });
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          syncReachable = true;
+          updateSyncPill("on");
+          if (!silent) setStatus("#syncStatus", "✅ داده‌ها روی سرور ذخیره شد.", "success");
+          return true;
+        } catch (e) {
+          syncReachable = false;
+          updateSyncPill("off");
+          if (!silent) setStatus("#syncStatus", `❌ ذخیره روی سرور ناموفق بود: ${e.message}`, "error");
+          return false;
+        }
+      }
+
+      function schedulePush() {
+        const auto = $("#autoSync");
+        if (auto && !auto.checked) return;
+        if (!getServerBase()) return;
+        clearTimeout(pushTimer);
+        pushTimer = setTimeout(() => pushToServer(true), 900);
+      }
+
+      function saveSettingsUI() {
+        settings = {
+          apiKey: $("#apiKey").value.trim(),
+          baseUrl: $("#baseUrl").value.trim(),
+          model: $("#model").value.trim(),
+          provider: settings.provider || "openrouter",
+          temperature: parseFloat($("#temperature").value) || 0.7,
+          maxTokens: parseInt($("#maxTokens").value) || 1200,
+          delayMs: parseInt($("#delayMs").value) || 400,
+          concurrency: Math.min(10, Math.max(1, parseInt($("#concurrency").value) || 3)),
+          emailLanguage: $("#emailLanguage").value,
+          outreachGoal: $("#outreachGoal").value.trim(),
+          followUpDays: parseInt($("#followUpDays").value) || 6,
+        };
+        localStorage.setItem(LS.settings, JSON.stringify(settings));
+        setStatus("#apiStatus", "✅ تنظیمات ذخیره شد", "success");
+        updateHeroPills();
+      }
+
+      function fillSettingsUI() {
+        $("#apiKey").value = settings.apiKey || "";
+        $("#baseUrl").value = settings.baseUrl || "https://openrouter.ai/api/v1";
+        $("#model").value = settings.model || "openrouter/free";
+        $("#temperature").value = settings.temperature ?? 0.7;
+        $("#maxTokens").value = settings.maxTokens ?? 1200;
+        $("#delayMs").value = settings.delayMs ?? 400;
+        $("#concurrency").value = settings.concurrency ?? 3;
+        $("#emailLanguage").value = settings.emailLanguage || "auto";
+        $("#outreachGoal").value = settings.outreachGoal || "";
+        $("#followUpDays").value = settings.followUpDays ?? 6;
+
+        $("#profile").value = profile;
+
+        $("#smtpServerUrl").value = smtpSettings.serverUrl || "http://127.0.0.1:8787";
+        $("#smtpUser").value = smtpSettings.user || "";
+        $("#smtpPass").value = smtpSettings.pass || "";
+
+        $("#agentUniversity").value = agentSettings.university || "";
+        $("#agentField").value = agentSettings.field || "";
+        $("#agentCount").value = agentSettings.count || 6;
+        $("#agentExtra").value = agentSettings.extra || "";
+
+        highlightProviderCard(settings.provider || "openrouter");
+      }
+
+      function highlightProviderCard(presetKey) {
+        $$(".provider-card").forEach((c) => {
+          c.classList.toggle("active", c.getAttribute("data-preset") === presetKey);
+        });
+        const p = PROVIDER_PRESETS[presetKey];
+        if (p) {
+          $("#providerHint").innerHTML = p.hint;
+          $("#getKeyLink").href = p.keyUrl;
+        }
+      }
+
+      function applyProviderPreset(presetKey) {
+        const p = PROVIDER_PRESETS[presetKey];
+        if (!p) return;
+        settings.provider = presetKey;
+        settings.baseUrl = p.baseUrl;
+        settings.model = p.model;
+        $("#baseUrl").value = p.baseUrl;
+        $("#model").value = p.model;
+        highlightProviderCard(presetKey);
+        saveSettingsUI();
+      }
+
+      function setStatus(selector, text, type = "") {
+        const el = $(selector);
+        if (!el) return;
+        el.textContent = text;
+        el.className = `status ${type}`;
+      }
+
+      // ===== SMTP / Backend Functions =====
+      async function sendViaBackend(emailData, signal) {
+        if (!smtpSettings.user || !smtpSettings.pass) {
+          throw new Error("تنظیمات ارسال جیمیل پر نشده است.");
+        }
+        const serverUrl = (smtpSettings.serverUrl || "http://127.0.0.1:8787").replace(/\/+$/, "");
+        const attachments = await getAttachmentsForSend();
+
+        const bodyData = {
+          user: smtpSettings.user,
+          pass: smtpSettings.pass,
+          to: emailData.to,
+          subject: emailData.subject,
+          body: emailData.body,
+          is_draft: emailData.is_draft || false,
+          attachments: attachments,
+        };
+
+        const endpoint = bodyData.is_draft ? "/api/draft" : "/api/send";
+        const res = await fetch(`${serverUrl}${endpoint}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(bodyData),
+          signal,
+        });
+
+        if (!res.ok) {
+          let errText = `HTTP ${res.status}`;
+          try {
+            const data = await res.json();
+            errText = data.error || data.detail || data.message || errText;
+          } catch { errText = await res.text(); }
+          throw new Error(errText);
+        }
+
+        return await res.json();
+      }
+
+      // ===== UI Renders =====
+      function renderStats() {
+        const stats = $("#stats");
+        const total = professors.length;
+        const prepared = professors.filter((p) => p.status === "Prepared").length;
+        const sent = professors.filter((p) => p.status === "Sent").length;
+        const replied = professors.filter((p) => p.status === "Replied").length;
+        const accepted = professors.filter((p) => p.status === "Accepted").length;
+
+        const followUpNeeded = professors.filter((p) => {
+          if (p.status !== "Sent" || !p.sentDate) return false;
+          const sentT = new Date(p.sentDate).getTime();
+          const days = (Date.now() - sentT) / (1000 * 3600 * 24);
+          return days >= (settings.followUpDays || 6);
+        }).length;
+
+        stats.innerHTML = `
+          <div class="stat"><b>${total}</b>کل اساتید</div>
+          <div class="stat"><b>${prepared}</b>Prepared</div>
+          <div class="stat"><b>${sent}</b>Sent</div>
+          <div class="stat"><b>${replied}</b>Replied</div>
+          <div class="stat"><b>${accepted}</b>Accepted</div>
+          <div class="stat ${followUpNeeded > 0 ? 'warn-stat' : ''}"><b>${followUpNeeded}</b>نیازمند پیگیری</div>
+        `;
+      }
+
+      function renderTable() {
+        const tbody = $("#tbody");
+        const q = $("#search").value.toLowerCase().trim();
+        const fP = $("#filterPriority").value;
+        const fS = $("#filterStatus").value;
+
+        const filtered = professors.filter((p) => {
+          const matchQ =
+            !q ||
+            [p.name, p.university, p.email, p.research, p.notes]
+              .filter(Boolean)
+              .some((s) => s.toLowerCase().includes(q));
+          const matchP = !fP || p.priority === fP;
+          const matchS = !fS || p.status === fS;
+          return matchQ && matchP && matchS;
+        });
+
+        tbody.innerHTML = "";
+
+        if (filtered.length === 0) {
+          tbody.innerHTML = `<tr><td colspan="8"><div class="empty-state"><div class="es-icon">📭</div><b>هیچ استادی یافت نشد</b>فیلترها را پاک کن یا از بخش «افزودن / ویرایش استاد» یک استاد اضافه کن.</div></td></tr>`;
+          return;
+        }
+
+        filtered.forEach((p, idx) => {
+          const tr = document.createElement("tr");
+
+          const needsFollowUp = (() => {
+            if (p.status !== "Sent" || !p.sentDate) return false;
+            const days = (Date.now() - new Date(p.sentDate).getTime()) / (1000 * 3600 * 24);
+            return days >= (settings.followUpDays || 6);
+          })();
+
+          tr.innerHTML = `
+            <td>${idx + 1}</td>
+            <td>
+              <b>${escapeHtml(p.name)}</b>
+              ${p.position ? `<br/><span class="small muted">${escapeHtml(p.position)}</span>` : ""}
+              ${p.university ? `<br/><span class="small">${escapeHtml(p.university)}</span>` : ""}
+              ${p.url ? `<br/><a href="${escapeHtml(p.url)}" target="_blank" class="small">🔗 لینک پروفایل</a>` : ""}
+            </td>
+            <td>${p.email ? `<a href="mailto:${escapeHtml(p.email)}">${escapeHtml(p.email)}</a>` : '<span class="muted">-</span>'}</td>
+            <td style="max-width:200px;" class="small">${escapeHtml(p.research || "-")}</td>
+            <td>
+              <select data-id="${p.id}" data-field="priority">
+                ${PRIORITIES.map((pr) => `<option value="${pr}" ${p.priority === pr ? "selected" : ""}>${pr}</option>`).join("")}
+              </select>
+            </td>
+            <td>
+              <select data-id="${p.id}" data-field="status">
+                ${STATUSES.map((st) => `<option value="${st}" ${p.status === st ? "selected" : ""}>${st}</option>`).join("")}
+              </select>
+              ${needsFollowUp ? `<br/><span class="badge">⏰ زمان پیگیری</span>` : ""}
+            </td>
+            <td style="max-width:220px;">
+              ${p.generatedEmail ? `
+                <div class="small"><b>${escapeHtml(p.generatedEmail.subject || "بدون عنوان")}</b></div>
+                <div class="small muted" style="white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${escapeHtml(p.generatedEmail.body || "")}</div>
+                <button data-id="${p.id}" class="btn small secondary btn-view-email" style="margin-top:4px">👁 مشاهده / ویرایش</button>
+              ` : `
+                <button data-id="${p.id}" class="btn small btn-gen-email">✨ تولید ایمیل</button>
+              `}
+            </td>
+            <td>
+              <div class="actions">
+                <button data-id="${p.id}" class="btn small secondary btn-edit">✏️</button>
+                <button data-id="${p.id}" class="btn small danger btn-del">🗑</button>
+              </div>
+            </td>
+          `;
+
+          tbody.appendChild(tr);
+        });
+      }
+
+      function escapeHtml(str) {
+        if (!str) return "";
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      // ===== Prompt Generators =====
+      function buildEmailPrompt(p) {
+        return [
+          {
+            role: "system",
+            content: "You are an expert academic advisor helping a student write compelling, personalized outreach emails to professors for admission/funding.",
+          },
+          {
+            role: "user",
+            content: `Write a personalized email to Professor ${p.name}.
+
+Student Profile:
+${profile || "A prospective graduate student seeking M.Sc. / Ph.D. opportunities."}
+
+Professor Info:
+Name: ${p.name}
+University: ${p.university || "N/A"}
+Department: ${p.department || "N/A"}
+Position: ${p.position || "N/A"}
+Research Interests: ${p.research || "N/A"}
+
+Goal / Instructions:
+${settings.outreachGoal || "Express interest in their group and inquire about open positions."}
+
+Language: ${settings.emailLanguage === "fa" ? "Persian" : "English"}
+
+Return ONLY a JSON object with two keys:
+{
+  "subject": "Email Subject Line",
+  "body": "Email body content..."
+}`,
+          },
+        ];
+      }
+
+      // ===== Batched / cancelable bulk runner (this is what makes sending & generating fast) =====
+      // Instead of doing one request, waiting `delayMs`, then the next (old behavior — slow),
+      // this fires up to `settings.concurrency` requests in parallel per batch, and only waits
+      // `delayMs` between batches. It also honors `cancelRequested` / an AbortController so the
+      // user can stop mid-flight from the "⏹ لغو" button.
+      function startProgress(total) {
+        cancelRequested = false;
+        opAbortController = new AbortController();
+        $("#progressRow").classList.add("show");
+        $("#progressBar").style.width = "0%";
+        $("#progressLabel").textContent = `0 / ${total}`;
+      }
+
+      function endProgress() {
+        $("#progressRow").classList.remove("show");
+        opAbortController = null;
+      }
+
+      function updateProgress(done, total) {
+        $("#progressBar").style.width = `${Math.round((done / total) * 100)}%`;
+        $("#progressLabel").textContent = `${done} / ${total}`;
+      }
+
+      async function runBatched(items, workerFn) {
+        const total = items.length;
+        startProgress(total);
+        let done = 0;
+        const concurrency = Math.max(1, parseInt(settings.concurrency) || 3);
+        let idx = 0;
+        while (idx < items.length) {
+          if (cancelRequested) break;
+          const batch = items.slice(idx, idx + concurrency);
+          idx += concurrency;
+          await Promise.all(batch.map(async (item) => {
+            if (cancelRequested) return;
+            try {
+              await workerFn(item, opAbortController.signal);
+            } catch (e) {
+              if (e?.name !== "AbortError") console.error(e);
+            } finally {
+              done++;
+              updateProgress(done, total);
+            }
+          }));
+          if (cancelRequested) break;
+          if (settings.delayMs && idx < items.length) await new Promise((r) => setTimeout(r, settings.delayMs));
+        }
+        endProgress();
+        return done;
+      }
+
+      async function sendAllPreparedEmails() {
+        const prepared = professors.filter((p) => p.status === "Prepared" && p.generatedEmail && p.email);
+        if (prepared.length === 0) {
+          alert("هیچ استادی با وضعیت Prepared (و ایمیل و متن آماده) پیدا نشد.");
+          return;
+        }
+        if (!confirm(`آیا ارسال ایمیل به ${prepared.length} استاد آغاز شود؟`)) return;
+
+        let okCount = 0, failCount = 0;
+        await runBatched(prepared, async (p, signal) => {
+          try {
+            await sendViaBackend({
+              to: p.email,
+              subject: p.generatedEmail.subject,
+              body: p.generatedEmail.body,
+            }, signal);
+            p.status = "Sent";
+            p.sentDate = new Date().toISOString();
+            okCount++;
+          } catch (e) {
+            failCount++;
+            throw e;
+          } finally {
+            saveProfs();
+          }
+        });
+
+        alert(`ارسال تمام شد.${cancelRequested ? " (لغو شد توسط کاربر)" : ""}\n✅ موفق: ${okCount}\n❌ ناموفق: ${failCount}`);
+      }
+
+      // ===== Event Handlers =====
+      async function generateEmailForProf(id, signal) {
+        const p = professors.find((x) => x.id === id);
+        if (!p) return;
+        const prompt = buildEmailPrompt(p);
+        const res = await callOpenRouterJSON(prompt, 2, signal);
+        p.generatedEmail = {
+          subject: res.subject || "Inquiry regarding graduate opportunities",
+          body: res.body || "",
+        };
+        p.status = "Prepared";
+        saveProfs();
+        return p.generatedEmail;
+      }
+
+      async function generateAllPending() {
+        const pending = professors.filter((p) => p.status === "Not started" || !p.generatedEmail);
+        if (pending.length === 0) {
+          alert("هیچ استادی در انتظار تولید ایمیل نیست.");
+          return;
+        }
+
+        const autoSend = $("#autoSendAfterGenerate").checked;
+        let genCount = 0, sentCount = 0, failCount = 0;
+        await runBatched(pending, async (p, signal) => {
+          try {
+            await generateEmailForProf(p.id, signal);
+            genCount++;
+            if (autoSend && p.email && p.generatedEmail) {
+              await sendViaBackend({
+                to: p.email,
+                subject: p.generatedEmail.subject,
+                body: p.generatedEmail.body,
+              }, signal);
+              p.status = "Sent";
+              p.sentDate = new Date().toISOString();
+              saveProfs();
+              sentCount++;
+            }
+          } catch (e) {
+            failCount++;
+            throw e;
+          }
+        });
+
+        alert(`پردازش تمام شد.${cancelRequested ? " (لغو شد توسط کاربر)" : ""}\n✨ تولید شده: ${genCount}${autoSend ? `\n📤 ارسال شده: ${sentCount}` : ""}\n❌ خطا: ${failCount}`);
+      }
+
+      // Open Modal
+      // ===== Edit an existing professor (after AI extraction or manual add) =====
+      function startEditProf(id) {
+        const p = professors.find((x) => x.id === id);
+        if (!p) return;
+        editingId = id;
+        $("#f_id").value = String(id);
+        $("#f_name").value = p.name || "";
+        $("#f_email").value = p.email || "";
+        $("#f_university").value = p.university || "";
+        $("#f_department").value = p.department || "";
+        $("#f_position").value = p.position || "";
+        $("#f_priority").value = p.priority || "B";
+        $("#f_status").value = p.status || "Not started";
+        $("#f_url").value = p.url || "";
+        $("#f_research").value = p.research || "";
+        $("#f_notes").value = p.notes || "";
+
+        $("#editBanner").classList.add("show");
+        $("#editBannerName").textContent = p.name || "";
+        $("#addFormSubmitBtn").textContent = "💾 ذخیرهٔ تغییرات";
+        $("#sec-add").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      function cancelEditProf() {
+        editingId = null;
+        $("#f_id").value = "";
+        $("#addForm").reset();
+        $("#editBanner").classList.remove("show");
+        $("#addFormSubmitBtn").textContent = "➕ افزودن";
+      }
+
+      function openModal(id) {
+        currentId = id;
+        const p = professors.find((x) => x.id === id);
+        if (!p) return;
+
+        $("#modalTitle").textContent = `ایمیل برای ${p.name}`;
+        $("#modalSubject").value = p.generatedEmail?.subject || "";
+        $("#modalBody").value = p.generatedEmail?.body || "";
+
+        // Set links
+        const encSub = encodeURIComponent(p.generatedEmail?.subject || "");
+        const encBody = encodeURIComponent(p.generatedEmail?.body || "");
+        const encEmail = encodeURIComponent(p.email || "");
+
+        $("#modalGmail").href = `https://mail.google.com/mail/?view=cm&fs=1&to=${encEmail}&su=${encSub}&body=${encBody}`;
+        $("#modalOutlook").href = `https://outlook.live.com/default.aspx?rru=compose&to=${encEmail}&subject=${encSub}&body=${encBody}`;
+        $("#modalMailto").href = `mailto:${p.email || ""}?subject=${encSub}&body=${encBody}`;
+
+        $("#modalStatus").textContent = "";
+        $("#modal").classList.remove("hidden");
+      }
+
+      function closeModal() {
+        $("#modal").classList.add("hidden");
+        currentId = null;
+      }
+
+      // ===== Bulk import / export helpers =====
+      const IMPORT_FIELD_ALIASES = {
+        name: ["name", "نام", "fullname", "full_name", "professor", "prof"],
+        email: ["email", "ایمیل", "mail", "e-mail"],
+        university: ["university", "دانشگاه", "school", "institution", "uni"],
+        department: ["department", "دانشکده", "دپارتمان", "dept", "faculty"],
+        position: ["position", "سمت", "title", "role"],
+        research: ["research", "پژوهش", "علایق", "interests", "research_interests"],
+        priority: ["priority", "اولویت"],
+        status: ["status", "وضعیت"],
+        notes: ["notes", "یادداشت", "note"],
+        url: ["url", "لینک", "link", "profile_url", "page"],
+      };
+
+      function normalizeKey(k) {
+        return String(k || "").trim().toLowerCase().replace(/\s+/g, "_");
+      }
+
+      function mapRowToProf(rawRow) {
+        const lowerMap = {};
+        Object.keys(rawRow).forEach((k) => { lowerMap[normalizeKey(k)] = rawRow[k]; });
+        const out = {};
+        for (const field of Object.keys(IMPORT_FIELD_ALIASES)) {
+          for (const alias of IMPORT_FIELD_ALIASES[field]) {
+            const key = normalizeKey(alias);
+            if (lowerMap[key] !== undefined && String(lowerMap[key]).trim() !== "") {
+              out[field] = String(lowerMap[key]).trim();
+              break;
+            }
+          }
+        }
+        return out;
+      }
+
+      // Small RFC4180-ish CSV parser: handles quoted fields, escaped quotes, commas inside quotes.
+      function parseCSV(text) {
+        text = text.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+        const rows = [];
+        let row = [];
+        let field = "";
+        let inQuotes = false;
+        for (let i = 0; i < text.length; i++) {
+          const c = text[i];
+          if (inQuotes) {
+            if (c === '"') {
+              if (text[i + 1] === '"') { field += '"'; i++; }
+              else inQuotes = false;
+            } else field += c;
+          } else {
+            if (c === '"') inQuotes = true;
+            else if (c === ",") { row.push(field); field = ""; }
+            else if (c === "\n") { row.push(field); rows.push(row); row = []; field = ""; }
+            else field += c;
+          }
+        }
+        if (field.length || row.length) { row.push(field); rows.push(row); }
+        return rows.filter((r) => r.some((c) => String(c).trim() !== ""));
+      }
+
+      function csvToObjects(text) {
+        const rows = parseCSV(text);
+        if (rows.length === 0) return [];
+        const headers = rows[0].map((h) => h.trim());
+        return rows.slice(1).map((r) => {
+          const obj = {};
+          headers.forEach((h, i) => { obj[h] = r[i] ?? ""; });
+          return obj;
+        });
+      }
+
+      function buildProfFromMapped(mapped) {
+        return {
+          id: Date.now() + Math.random(),
+          name: mapped.name || "بدون نام",
+          email: mapped.email || "",
+          university: mapped.university || "",
+          department: mapped.department || "",
+          position: mapped.position || "",
+          research: mapped.research || "",
+          priority: PRIORITIES.includes((mapped.priority || "").toUpperCase()) ? mapped.priority.toUpperCase() : "B",
+          status: STATUSES.includes(mapped.status) ? mapped.status : "Not started",
+          notes: mapped.notes || "",
+          url: mapped.url || "",
+        };
+      }
+
+      function runBulkImport(rawText, sourceLabel) {
+        const text = (rawText || "").trim();
+        if (!text) {
+          setStatus("#bulkStatus", "متنی برای وارد کردن وجود ندارد.", "warn");
+          return;
+        }
+        let added = 0, skipped = 0;
+        try {
+          if (text.startsWith("[") || text.startsWith("{")) {
+            // JSON array (or single object)
+            const parsed = JSON.parse(text);
+            const arr = Array.isArray(parsed) ? parsed : [parsed];
+            arr.forEach((item) => {
+              if (!item || (!item.name && !item.email)) { skipped++; return; }
+              professors.push(buildProfFromMapped({
+                name: item.name, email: item.email, university: item.university,
+                department: item.department, position: item.position, research: item.research,
+                priority: item.priority, status: item.status, notes: item.notes, url: item.url,
+              }));
+              added++;
+            });
+          } else {
+            // CSV
+            const rows = csvToObjects(text);
+            if (rows.length === 0) throw new Error("هیچ ردیفی در CSV پیدا نشد.");
+            rows.forEach((row) => {
+              const mapped = mapRowToProf(row);
+              if (!mapped.name && !mapped.email) { skipped++; return; }
+              professors.push(buildProfFromMapped(mapped));
+              added++;
+            });
+          }
+          saveProfs();
+          const src = sourceLabel ? ` (از ${sourceLabel})` : "";
+          setStatus(
+            "#bulkStatus",
+            `✅ ${added} استاد اضافه شد${src}.${skipped ? ` (${skipped} ردیف نامعتبر رد شد)` : ""}`,
+            "success"
+          );
+        } catch (e) {
+          setStatus("#bulkStatus", `❌ خطا در پردازش ورودی: ${e.message}\nمطمئن شو ورودی یا JSON معتبر (با [ شروع شود) یا CSV با هدر است.`, "error");
+        }
+      }
+
+      function downloadFile(filename, content, mime) {
+        const blob = new Blob([content], { type: mime });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 2000);
+      }
+
+      const CSV_COLUMNS = ["name","email","university","department","position","research","priority","status","notes","url"];
+
+      function csvEscape(v) {
+        const s = v == null ? "" : String(v);
+        if (/[",\n]/.test(s)) return `"${s.replace(/"/g, '""')}"`;
+        return s;
+      }
+
+      function professorsToCSV() {
+        const lines = [CSV_COLUMNS.join(",")];
+        professors.forEach((p) => {
+          lines.push(CSV_COLUMNS.map((c) => csvEscape(p[c])).join(","));
+        });
+        return "\uFEFF" + lines.join("\n");
+      }
+
+      function professorsToWorksheetRows() {
+        return professors.map((p) => ({
+          "نام": p.name || "",
+          "ایمیل": p.email || "",
+          "دانشگاه": p.university || "",
+          "دانشکده": p.department || "",
+          "سمت": p.position || "",
+          "علایق پژوهشی": p.research || "",
+          "اولویت": p.priority || "",
+          "وضعیت": p.status || "",
+          "لینک": p.url || "",
+          "یادداشت": p.notes || "",
+          "تاریخ ارسال": p.sentDate ? new Date(p.sentDate).toLocaleDateString("fa-IR") : "",
+          "موضوع ایمیل": p.generatedEmail?.subject || "",
+        }));
+      }
+
+      // DOM Initialization
+      document.addEventListener("DOMContentLoaded", async () => {
+        loadAll();
+        fillSettingsUI();
+        updateHeroPills();
+        await refreshAttachmentUI();
+        renderStats();
+        renderTable();
+
+        // Try to load shared data from server.py on startup (falls back to local data if unreachable)
+        updateSyncPill("off");
+        pullFromServer(true);
+        // Poll periodically so changes made from other devices show up here too
+        setInterval(() => {
+          const auto = $("#autoSync");
+          if (auto && auto.checked) pullFromServer(true);
+        }, 20000);
+
+        // Section-nav active-link highlighting on scroll
+        const navLinks = $$("#sectionNav a");
+        const sections = navLinks.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+        if ("IntersectionObserver" in window && sections.length) {
+          const obs = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const id = "#" + entry.target.id;
+                navLinks.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === id));
+              }
+            });
+          }, { rootMargin: "-160px 0px -70% 0px" });
+          sections.forEach((s) => obs.observe(s));
+        }
+
+        // Preset cards
+        $$(".provider-card").forEach((card) => {
+          card.addEventListener("click", () => {
+            const preset = card.getAttribute("data-preset");
+            applyProviderPreset(preset);
+          });
+        });
+
+        // Settings Buttons
+        $("#saveSettings").addEventListener("click", saveSettingsUI);
+
+        $("#testApi").addEventListener("click", async () => {
+          saveSettingsUI();
+          setStatus("#apiStatus", "در حال تست API...", "warn");
+          try {
+            const res = await callOpenRouter([{ role: "user", content: "Say hello in 3 words." }]);
+            setStatus("#apiStatus", `✅ پاسخ دریافت شد: ${res}`, "success");
+          } catch (e) {
+            setStatus("#apiStatus", `❌ خطا: ${e.message}`, "error");
+          }
+        });
+
+        $("#saveProfile").addEventListener("click", () => {
+          profile = $("#profile").value;
+          localStorage.setItem(LS.profile, profile);
+          setStatus("#profileStatus", "✅ پروفایل ذخیره شد", "success");
+        });
+
+        // Attachments
+        $("#attach1Input").addEventListener("change", async (e) => {
+          if (e.target.files[0]) {
+            await saveFileDB("attach1", e.target.files[0]);
+            await refreshAttachmentUI();
+          }
+        });
+
+        $("#attach2Input").addEventListener("change", async (e) => {
+          if (e.target.files[0]) {
+            await saveFileDB("attach2", e.target.files[0]);
+            await refreshAttachmentUI();
+          }
+        });
+
+        $("#removeAttach1").addEventListener("click", async () => {
+          await deleteFileDB("attach1");
+          await refreshAttachmentUI();
+        });
+
+        $("#removeAttach2").addEventListener("click", async () => {
+          await deleteFileDB("attach2");
+          await refreshAttachmentUI();
+        });
+
+        // SMTP
+        $("#toggleGuide").addEventListener("click", (e) => {
+          e.preventDefault();
+          $("#gmailGuide").classList.toggle("hidden");
+        });
+
+        $("#smtpSave").addEventListener("click", () => {
+          smtpSettings = {
+            serverUrl: $("#smtpServerUrl").value.trim(),
+            user: $("#smtpUser").value.trim(),
+            pass: $("#smtpPass").value.trim(),
+          };
+          localStorage.setItem(LS.smtp, JSON.stringify(smtpSettings));
+          setStatus("#gmailStatus", "✅ تنظیمات جیمیل ذخیره شد", "success");
+          updateHeroPills();
+          pullFromServer(true);
+        });
+
+        $("#gmailTest").addEventListener("click", async () => {
+          setStatus("#gmailStatus", "در حال ارسال ایمیل تست...", "warn");
+          try {
+            await sendViaBackend({
+              to: smtpSettings.user,
+              subject: "Test Email - Outreach Studio",
+              body: "این یک ایمیل تست از طرف Outreach Studio است.",
+            });
+            setStatus("#gmailStatus", "✅ ایمیل تست با موفقیت ارسال شد!", "success");
+          } catch (e) {
+            setStatus("#gmailStatus", `❌ خطا: ${e.message}`, "error");
+          }
+        });
+
+        // Agent Search
+        $("#agentSearchBtn").addEventListener("click", async () => {
+          const uni = $("#agentUniversity").value.trim();
+          const field = $("#agentField").value.trim();
+          const count = parseInt($("#agentCount").value) || 6;
+          const extra = $("#agentExtra").value.trim();
+
+          if (!uni) {
+            alert("لطفاً نام دانشگاه را وارد کنید.");
+            return;
+          }
+
+          agentSettings = { university: uni, field, count, extra };
+          localStorage.setItem(LS.agent, JSON.stringify(agentSettings));
+
+          setStatus("#agentStatus", "🤖 AI Agent در حال جست‌وجوی اساتید...", "warn");
+
+          try {
+            const prompt = [
+              {
+                role: "system",
+                content: "You are an autonomous academic search agent. Search for faculty members matching the query.",
+              },
+              {
+                role: "user",
+                content: `Find ${count} professors/faculty members at "${uni}" working in the field of "${field}".
+Extra instructions: ${extra}
+
+Return ONLY a JSON array of objects with the following structure:
+[
+  {
+    "name": "Prof. Full Name",
+    "email": "email@uni.edu",
+    "university": "${uni}",
+    "department": "Department",
+    "position": "Title",
+    "research": "Summary of research",
+    "url": "faculty page URL"
+  }
+]`,
+              },
+            ];
+
+            const results = await callOpenRouterOnlineJSON(prompt);
+            if (Array.isArray(results) && results.length > 0) {
+              const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+              let unverifiedCount = 0;
+              results.forEach((res) => {
+                const email = (res.email || "").trim();
+                const emailLooksValid = emailRe.test(email);
+                if (!emailLooksValid) unverifiedCount++;
+                professors.push({
+                  id: Date.now() + Math.random(),
+                  name: res.name || "Unknown",
+                  email: emailLooksValid ? email : "",
+                  university: res.university || uni,
+                  department: res.department || "",
+                  position: res.position || "",
+                  research: res.research || field,
+                  priority: "B",
+                  status: "Not started",
+                  url: res.url || "",
+                  notes: emailLooksValid
+                    ? "افزوده شده توسط AI Agent"
+                    : "⚠️ ایمیل تاییدنشده — قبل از ارسال دستی بررسی کن",
+                });
+              });
+              saveProfs();
+              const warn = unverifiedCount > 0 ? ` (${unverifiedCount} مورد ایمیل نامعتبر/خالی — دستی بررسی کن)` : "";
+              setStatus("#agentStatus", `✅ تعداد ${results.length} استاد اضافه شدند!${warn}`, unverifiedCount > 0 ? "warn" : "success");
+            } else {
+              const snippet = (lastRawAIResponse || "").trim().slice(0, 300);
+              setStatus(
+                "#agentStatus",
+                `هیچ استادی استخراج نشد. پاسخ خام مدل:\n${snippet || "(پاسخ خالی بود)"}`,
+                "error"
+              );
+            }
+          } catch (e) {
+            setStatus("#agentStatus", `❌ خطا: ${e.message}`, "error");
+          }
+        });
+
+        // Add / Edit Professor Form
+        $("#addForm").addEventListener("submit", (e) => {
+          e.preventDefault();
+          const fields = {
+            name: $("#f_name").value.trim(),
+            email: $("#f_email").value.trim(),
+            university: $("#f_university").value.trim(),
+            department: $("#f_department").value.trim(),
+            position: $("#f_position").value.trim(),
+            priority: $("#f_priority").value,
+            status: $("#f_status").value,
+            url: $("#f_url").value.trim(),
+            research: $("#f_research").value.trim(),
+            notes: $("#f_notes").value.trim(),
+          };
+
+          if (editingId != null) {
+            const p = professors.find((x) => x.id === editingId);
+            if (p) Object.assign(p, fields);
+            saveProfs();
+            cancelEditProf();
+          } else {
+            professors.push({ id: Date.now(), ...fields });
+            saveProfs();
+            $("#addForm").reset();
+          }
+        });
+
+        $("#resetForm").addEventListener("click", () => {
+          if (editingId != null) cancelEditProf();
+          else $("#addForm").reset();
+        });
+
+        $("#cancelEditBtn").addEventListener("click", cancelEditProf);
+
+        // Extract Text
+        $("#extractBtn").addEventListener("click", async () => {
+          const text = $("#extractInput").value.trim();
+          if (!text) return;
+          setStatus("#extractStatus", "در حال استخراج...", "warn");
+          try {
+            const prompt = [
+              { role: "system", content: "Extract professor details into JSON." },
+              { role: "user", content: `Extract details from:\n${text}\n\nReturn JSON object with keys: name, email, university, department, position, research, url` }
+            ];
+            const data = await callOpenRouterJSON(prompt);
+            if (data) {
+              $("#f_name").value = data.name || "";
+              $("#f_email").value = data.email || "";
+              $("#f_university").value = data.university || "";
+              $("#f_department").value = data.department || "";
+              $("#f_position").value = data.position || "";
+              $("#f_research").value = data.research || "";
+              $("#f_url").value = data.url || "";
+              setStatus("#extractStatus", "✅ اطلاعات در فرم قرار گرفت.", "success");
+            }
+          } catch (e) {
+            setStatus("#extractStatus", `❌ خطا: ${e.message}`, "error");
+          }
+        });
+
+        // Bulk Actions — import from textarea
+        $("#bulkImport").addEventListener("click", () => {
+          runBulkImport($("#bulkInput").value, "متن");
+        });
+
+        // Bulk Actions — import from uploaded CSV/JSON file
+        $("#bulkFileInput").addEventListener("change", async (e) => {
+          const file = e.target.files[0];
+          if (!file) return;
+          try {
+            const text = await file.text();
+            $("#bulkInput").value = text;
+            runBulkImport(text, file.name);
+          } catch (err) {
+            setStatus("#bulkStatus", `❌ خطا در خواندن فایل: ${err.message}`, "error");
+          } finally {
+            e.target.value = "";
+          }
+        });
+
+        $("#loadSample").addEventListener("click", () => {
+          const sample = [
+            { name: "Prof. Jane Smith", email: "jane.smith@example-university.edu", university: "Example University", department: "Computer Science", position: "Associate Professor", research: "Machine learning, NLP", priority: "A", status: "Not started", url: "https://example-university.edu/~jsmith", notes: "" },
+            { name: "Prof. John Doe", email: "john.doe@example-university.edu", university: "Example University", department: "Electrical Engineering", position: "Professor", research: "Embedded systems, IoT security", priority: "S", status: "Not started", url: "", notes: "" },
+          ];
+          $("#bulkInput").value = JSON.stringify(sample, null, 2);
+          setStatus("#bulkStatus", "دادهٔ نمونه در کادر بالا قرار گرفت — روی «وارد کردن از متن بالا» بزن.", "warn");
+        });
+
+        // JSON full backup / restore
+        $("#exportJson").addEventListener("click", () => {
+          downloadFile(`outreach-backup-${new Date().toISOString().slice(0,10)}.json`, JSON.stringify({ professors, profile }, null, 2), "application/json");
+        });
+
+        $("#importJson").addEventListener("change", async (e) => {
+          const file = e.target.files[0];
+          if (!file) return;
+          try {
+            const text = await file.text();
+            const data = JSON.parse(text);
+            const arr = Array.isArray(data) ? data : data.professors;
+            if (!Array.isArray(arr)) throw new Error("ساختار فایل JSON معتبر نیست.");
+            if (!confirm(`این فایل شامل ${arr.length} استاد است. جایگزین لیست فعلی (${professors.length} استاد) شود؟`)) return;
+            professors = arr.map((p) => ({ id: p.id || (Date.now() + Math.random()), ...p }));
+            if (!Array.isArray(data) && typeof data.profile === "string") {
+              profile = data.profile;
+              localStorage.setItem(LS.profile, profile);
+              $("#profile").value = profile;
+            }
+            saveProfs();
+            setStatus("#bulkStatus", `✅ ${arr.length} استاد از پشتیبان بازیابی شد.`, "success");
+          } catch (err) {
+            setStatus("#bulkStatus", `❌ خطا در بازیابی JSON: ${err.message}`, "error");
+          } finally {
+            e.target.value = "";
+          }
+        });
+
+        $("#exportCsvBtn").addEventListener("click", () => {
+          if (professors.length === 0) { alert("لیست خالی است."); return; }
+          downloadFile(`outreach-log-${new Date().toISOString().slice(0,10)}.csv`, professorsToCSV(), "text/csv;charset=utf-8");
+        });
+
+        // Excel export (SheetJS, already loaded via CDN in <head>)
+        $("#exportExcel").addEventListener("click", () => {
+          if (professors.length === 0) { alert("لیست خالی است."); return; }
+          try {
+            const ws = XLSX.utils.json_to_sheet(professorsToWorksheetRows());
+            ws["!cols"] = [
+              { wch: 22 }, { wch: 26 }, { wch: 22 }, { wch: 18 }, { wch: 16 },
+              { wch: 30 }, { wch: 8 }, { wch: 12 }, { wch: 26 }, { wch: 20 }, { wch: 12 }, { wch: 30 },
+            ];
+            const wb = XLSX.utils.book_new();
+            XLSX.utils.book_append_sheet(wb, ws, "Outreach Log");
+            XLSX.writeFile(wb, `outreach-log-${new Date().toISOString().slice(0,10)}.xlsx`);
+            setStatus("#statusMsg", "✅ فایل اکسل دانلود شد.", "success");
+          } catch (err) {
+            setStatus("#statusMsg", `❌ خطا در ساخت فایل اکسل: ${err.message}`, "error");
+          }
+        });
+
+        // Copy as TSV for pasting directly into Google Sheets
+        $("#copySheet").addEventListener("click", async () => {
+          if (professors.length === 0) { alert("لیست خالی است."); return; }
+          const rows = professorsToWorksheetRows();
+          const headers = Object.keys(rows[0] || {});
+          const tsv = [headers.join("\t")]
+            .concat(rows.map((r) => headers.map((h) => String(r[h] ?? "").replace(/\t/g, " ").replace(/\n/g, " ")).join("\t")))
+            .join("\n");
+          try {
+            await navigator.clipboard.writeText(tsv);
+            setStatus("#statusMsg", "📋 کپی شد — حالا در Google Sheets بچسبان (Ctrl/Cmd+V).", "success");
+          } catch (err) {
+            setStatus("#statusMsg", `❌ کپی خودکار ممکن نشد: ${err.message}`, "error");
+          }
+        });
+
+        // Save all Prepared emails as Gmail drafts
+        async function saveAllAsDrafts() {
+          const prepared = professors.filter((p) => p.generatedEmail && p.email && (p.status === "Prepared" || p.status === "Not started"));
+          if (prepared.length === 0) { alert("ایمیل آماده‌ای برای ذخیره به‌عنوان Draft پیدا نشد."); return; }
+          let ok = 0, fail = 0;
+          await runBatched(prepared, async (p, signal) => {
+            try {
+              await sendViaBackend({ to: p.email, subject: p.generatedEmail.subject, body: p.generatedEmail.body, is_draft: true }, signal);
+              ok++;
+            } catch (e) { fail++; throw e; }
+          });
+          alert(`ذخیرهٔ Draft تمام شد.\n✅ موفق: ${ok}\n❌ ناموفق: ${fail}`);
+        }
+        $("#saveAllDrafts").addEventListener("click", saveAllAsDrafts);
+        $("#saveAllDrafts2").addEventListener("click", saveAllAsDrafts);
+
+        // Open a Gmail compose tab for every Prepared professor (browser may block popups after the first few)
+        $("#openAllGmail").addEventListener("click", () => {
+          const prepared = professors.filter((p) => p.generatedEmail && p.email);
+          if (prepared.length === 0) { alert("ایمیل آماده‌ای پیدا نشد."); return; }
+          if (!confirm(`${prepared.length} تب Gmail باز شود؟ (مرورگر ممکن است popup ها را مسدود کند)`)) return;
+          prepared.forEach((p) => {
+            const encSub = encodeURIComponent(p.generatedEmail.subject || "");
+            const encBody = encodeURIComponent(p.generatedEmail.body || "");
+            const encEmail = encodeURIComponent(p.email || "");
+            window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=${encEmail}&su=${encSub}&body=${encBody}`, "_blank");
+          });
+        });
+
+        $("#modalRegenerate").addEventListener("click", async (e) => {
+          if (currentId == null) return;
+          const btn = e.currentTarget;
+          const original = btn.innerHTML;
+          btn.disabled = true;
+          btn.innerHTML = `<span class="spin"></span> در حال تولید...`;
+          setStatus("#modalStatus", "در حال تولید مجدد...", "warn");
+          try {
+            const email = await generateEmailForProf(currentId);
+            $("#modalSubject").value = email?.subject || "";
+            $("#modalBody").value = email?.body || "";
+            setStatus("#modalStatus", "✅ ایمیل دوباره تولید شد.", "success");
+          } catch (err) {
+            setStatus("#modalStatus", `❌ خطا: ${err.message}`, "error");
+          } finally {
+            btn.disabled = false;
+            btn.innerHTML = original;
+          }
+        });
+
+        $("#modalDraft").addEventListener("click", async () => {
+          const p = professors.find((x) => x.id === currentId);
+          if (!p) return;
+          setStatus("#modalStatus", "در حال ذخیرهٔ Draft...", "warn");
+          try {
+            await sendViaBackend({ to: p.email, subject: $("#modalSubject").value, body: $("#modalBody").value, is_draft: true });
+            setStatus("#modalStatus", "✅ به‌عنوان Draft ذخیره شد.", "success");
+          } catch (e) {
+            setStatus("#modalStatus", `❌ خطا: ${e.message}`, "error");
+          }
+        });
+
+        // Cancel a running bulk operation (generate-all / send-all)
+        $("#cancelOpBtn").addEventListener("click", () => {
+          cancelRequested = true;
+          if (opAbortController) opAbortController.abort();
+        });
+
+        // Cloud sync
+        $("#syncNowBtn").addEventListener("click", async () => {
+          const pulled = await pullFromServer(false);
+          if (!pulled) await pushToServer(false);
+        });
+
+        // Table Delegations
+        $("#tbody").addEventListener("change", (e) => {
+          const target = e.target;
+          const id = parseFloat(target.getAttribute("data-id"));
+          const field = target.getAttribute("data-field");
+          if (!id || !field) return;
+
+          const p = professors.find((x) => x.id === id);
+          if (p) {
+            p[field] = target.value;
+            saveProfs();
+          }
+        });
+
+        $("#tbody").addEventListener("click", async (e) => {
+          const btn = e.target.closest("button");
+          if (!btn) return;
+          const id = parseFloat(btn.getAttribute("data-id"));
+
+          if (btn.classList.contains("btn-gen-email")) {
+            const original = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = `<span class="spin"></span> در حال تولید...`;
+            try {
+              await generateEmailForProf(id);
+            } catch (err) {
+              alert(`خطا در تولید ایمیل: ${err.message}`);
+            } finally {
+              btn.disabled = false;
+              btn.innerHTML = original;
+            }
+          } else if (btn.classList.contains("btn-view-email")) {
+            openModal(id);
+          } else if (btn.classList.contains("btn-edit")) {
+            startEditProf(id);
+          } else if (btn.classList.contains("btn-del")) {
+            if (confirm("آیا مطمئن هستید؟")) {
+              professors = professors.filter((x) => x.id !== id);
+              if (editingId === id) cancelEditProf();
+              saveProfs();
+            }
+          }
+        });
+
+        // Toolbar Events
+        $("#generatePending").addEventListener("click", generateAllPending);
+        $("#sendAllPrepared").addEventListener("click", sendAllPreparedEmails);
+        $("#sendAllPrepared2").addEventListener("click", sendAllPreparedEmails);
+        $("#clearAll").addEventListener("click", () => {
+          if (professors.length === 0) return;
+          if (!confirm(`آیا مطمئنی می‌خواهی همه‌ی ${professors.length} استاد حذف بشوند؟ این کار قابل بازگشت نیست.`)) return;
+          professors = [];
+          saveProfs();
+        });
+
+        $("#search").addEventListener("input", renderTable);
+        $("#filterPriority").addEventListener("change", renderTable);
+        $("#filterStatus").addEventListener("change", renderTable);
+
+        // Modal Handlers
+        $("#modalClose").addEventListener("click", closeModal);
+
+        $("#modalSave").addEventListener("click", () => {
+          const p = professors.find((x) => x.id === currentId);
+          if (p) {
+            p.generatedEmail = {
+              subject: $("#modalSubject").value,
+              body: $("#modalBody").value,
+            };
+            saveProfs();
+            setStatus("#modalStatus", "✅ ذخیره شد", "success");
+          }
+        });
+
+        $("#modalCopy").addEventListener("click", () => {
+          const text = `Subject: ${$("#modalSubject").value}\n\n${$("#modalBody").value}`;
+          navigator.clipboard.writeText(text);
+          setStatus("#modalStatus", "📋 کپی شد", "success");
+        });
+
+        $("#modalSend").addEventListener("click", async () => {
+          const p = professors.find((x) => x.id === currentId);
+          if (!p) return;
+          setStatus("#modalStatus", "در حال ارسال...", "warn");
+          try {
+            await sendViaBackend({
+              to: p.email,
+              subject: $("#modalSubject").value,
+              body: $("#modalBody").value,
+            });
+            p.status = "Sent";
+            p.sentDate = new Date().toISOString();
+            saveProfs();
+            setStatus("#modalStatus", "✅ با موفقیت ارسال شد!", "success");
+          } catch (e) {
+            setStatus("#modalStatus", `❌ خطا: ${e.message}`, "error");
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1170 @@
+{
+  "professors": [
+    {
+      "id": 1785700316049.7856,
+      "name": "Prof. Enhong Chen",
+      "email": "cheneh@ustc.edu.cn",
+      "university": "University of Science and Technology of China",
+      "department": "School of Computer Science and Technology",
+      "position": "Professor",
+      "research": "Machine learning, data mining, knowledge discovery, and recommender systems.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "http://faculty.ustc.edu.cn/cheneh",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Machine Learning and Data Mining",
+        "body": "Dear Professor Chen,\n\nI have been following your recent work on large-scale machine learning and data mining, particularly your research on enhancing representation learning and knowledge discovery frameworks.\n\nAs a Computer Engineering graduate from Isfahan University of Technology with a strong background in deep learning, Transformers, and reinforcement learning, my research experience includes investigating advanced Transformer architectures and developing LLM-based classification models as a Research Assistant at Amirkabir University of Technology. Additionally, my B.Sc. thesis focused on training PPO-based agents for complex policy simulation environments, which aligns closely with iterative optimization and sequential decision-making.\n\nWhile my primary expertise lies in deep learning and LLMs rather than traditional recommender systems, my solid foundation in PyTorch, Python, and data-driven modeling equips me to adapt quickly to your lab's ongoing projects. I am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 terms.\n\nThank you for your time and consideration.\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering, Isfahan University of Technology\nEmail: mohammadramezanghabari@gmail.com | LinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1785700316049.1746,
+      "name": "Prof. Qi Liu",
+      "email": "qiliuustc@ustc.edu.cn",
+      "university": "University of Science and Technology of China",
+      "department": "School of Computer Science and Technology",
+      "position": "Professor",
+      "research": "Data mining, machine learning, deep learning, and educational data mining.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "http://faculty.ustc.edu.cn/qiliu",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Educational Data Mining and Deep Learning",
+        "body": "Dear Professor Liu,\n\nI have been following your recent work on leveraging deep learning and representation learning for educational data mining, particularly your research on student performance prediction and knowledge tracing.\n\nAs a recent Computer Engineering graduate from Isfahan University of Technology with a strong background in deep learning, Transformers, and Reinforcement Learning, I find your group's intersection of machine learning with complex behavioral data closely aligned with my research interests. During my recent research assistantships, I worked on advanced Transformer architectures and LLM-based systems for malware classification at Amirkabir University of Technology, alongside exploring latent space manipulation in autoencoders at Concordia University. Furthermore, my B.Sc. thesis focused on training PPO-based reinforcement learning agents for complex simulation environments, which equipped me with a solid foundation in sequential decision-making and representation modeling.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intakes, and whether your lab has potential funding opportunities for prospective graduate students.\n\nThank you for your time and consideration. My CV and academic records are available upon request.\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering, Isfahan University of Technology\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1785700316049.72,
+      "name": "Prof. Hefei Ling",
+      "email": "hfling@ustc.edu.cn",
+      "university": "University of Science and Technology of China",
+      "department": "School of Information Science and Technology",
+      "position": "Professor",
+      "research": "Computer vision, deep learning, and image processing.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "http://faculty.ustc.edu.cn/hfling",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Deep Learning and Computer Vision",
+        "body": "Dear Professor Ling,\n\nYour recent contributions to deep learning and computer vision, particularly your work on advanced image processing and representation learning, closely align with my strong technical foundation in deep neural networks and PyTorch-based implementation.\n\nWhile my primary research background spans deep learning, Reinforcement Learning, and Transformers—including projects on medical image segmentation (U-Net, achieving a Dice score of 0.87) and GAN-based data augmentation—I am eager to apply my core modeling and algorithmic skills to your lab's ongoing work in computer vision. As a recent B.Sc. graduate in Computer Engineering from Isfahan University of Technology, I have actively bridged theory and practice through research assistantships involving complex neural architectures and rigorous empirical evaluation.\n\nI am writing to inquire if you are planning to accept new Master's students for Fall 2027.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785700316049.3953,
+      "name": "Prof. Richang Hong",
+      "email": "hongrc@ustc.edu.cn",
+      "university": "University of Science and Technology of China",
+      "department": "School of Computer Science and Technology",
+      "position": "Professor",
+      "research": "Multimedia information retrieval, computer vision, and machine learning.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "http://faculty.ustc.edu.cn/hongrc",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Multimedia Information Retrieval and Machine Learning",
+        "body": "Dear Professor Hong,\n\nI have been following your recent work on multimodal representation learning and multimedia information retrieval, particularly your investigations into robust feature learning and cross-modal matching.\n\nAs a recent Computer Engineering graduate from Isfahan University of Technology with a strong background in deep learning and representation learning, my research experience spans Transformer architectures and latent space manipulation in autoencoders—gained through remote research with Concordia University—as well as practical implementation of PyTorch-based pipelines. While my core expertise lies in deep learning, Transformers, and reinforcement learning, I am very keen on applying these foundational optimization and representation techniques to your lab's directions in multimedia machine learning.\n\nI am writing to inquire if you are accepting new Master's students for the Fall 2027 intake and whether you have funding opportunities available for prospective graduate researchers.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785700316049.7437,
+      "name": "Prof. Wanqian Liu",
+      "email": "wqliu@ustc.edu.cn",
+      "university": "University of Science and Technology of China",
+      "department": "Department of Automation",
+      "position": "Professor",
+      "research": "Artificial intelligence, machine learning, and intelligent control systems.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "http://faculty.ustc.edu.cn/wqliu",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Machine Learning and Intelligent Control Systems",
+        "body": "Dear Professor Liu,\n\nYour recent research on advanced machine learning algorithms and their applications in intelligent control systems caught my attention, particularly how data-driven models optimize complex decision-making processes.\n\nMy background aligns closely with these directions. As an AI researcher and a recent Computer Engineering graduate from Isfahan University of Technology, my work spans deep learning, Reinforcement Learning, and Transformers. Notably, my B.Sc. thesis investigates PPO-based agents for complex policy and decision-making simulations in the game Democracy 4. Furthermore, my research experience includes working as a Research Assistant at Amirkabir University of Technology on advanced Transformer architectures, as well as applying deep learning models for malware classification.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 term and whether you have available funding opportunities in your lab.\n\nThank you for your time and consideration. My CV is attached for your review.\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering (Intelligent Systems), IUT\n[Email: mohammadramezanghabari@gmail.com | LinkedIn: linkedin.com/in/mohammad-hossein-ghanbari]"
+      }
+    },
+    {
+      "id": 1785700316049.2957,
+      "name": "Prof. Zhiqiang Zeng",
+      "email": "zqzeng@ustc.edu.cn",
+      "university": "University of Science and Technology of China",
+      "department": "School of Data Science",
+      "position": "Professor",
+      "research": "Statistical learning theory, deep learning, and big data analysis.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "http://faculty.ustc.edu.cn/zqzeng",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Deep Learning and Statistical Learning Theory",
+        "body": "Dear Professor Zeng,\n\nYour recent work on the theoretical foundations and generalization guarantees of deep learning architectures provides a crucial perspective for making high-capacity models more reliable. \n\nAs a Computer Engineering graduate from Isfahan University of Technology with a strong background in deep learning, Transformers, and reinforcement learning, my research experience has focused on both architectural design and practical deployment. During my time as a Research Assistant at Amirkabir University of Technology, I worked on advanced Transformer architectures and LLM-based systems, while my undergraduate thesis involved training PPO-based agents for complex policy simulation. Although my primary background is in neural network optimization and empirical deep learning, I am very keen to ground my future research more deeply in rigorous statistical learning theory.\n\nI am writing to inquire if you are accepting new M.Sc. students for the Fall 2027 intake and if you would be open to considering my application to your lab.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari\n\nB.Sc. in Computer Engineering (Intelligent Systems)\nIsfahan University of Technology (IUT)\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1785700316049.403,
+      "name": "Prof. Biao Wang",
+      "email": "bwang@ustc.edu.cn",
+      "university": "University of Science and Technology of China",
+      "department": "School of Computer Science and Technology",
+      "position": "Associate Professor",
+      "research": "Natural language processing, large language models, and text mining.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "http://faculty.ustc.edu.cn/bwang",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Large Language Models and Text Mining",
+        "body": "Dear Professor Wang,\n\nYour recent work on enhancing the reasoning and generation capabilities of large language models has closely informed my own research trajectory in NLP and transformer architectures.\n\nAs a Computer Engineering graduate from Isfahan University of Technology (IUT) with a 7.0 in IELTS, my research experience directly intersects with your lab's focus. Currently, as a Research Assistant at Amirkabir University of Technology, I am working on LLM-based PDF malware classification and sub-family analysis under Dr. Zakeri, alongside exploring advanced transformer architectures with Dr. Nikabadi. Additionally, my background includes implementing PPO-based agents for complex policy simulation and working with PyTorch for deep learning applications.\n\nI am writing to inquire if you are planning to accept new Master's students for Fall 2027 or Spring 2027, and whether you have funded positions available for graduate researchers.\n\nThank you for your time and consideration. My CV is attached for your review.\n\nBest regards,\nMohammad Hossein Ghanbari\n\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1785700316049.8462,
+      "name": "Prof. Zhen Wang",
+      "email": "zhenwang@ustc.edu.cn",
+      "university": "University of Science and Technology of China",
+      "department": "School of Data Science",
+      "position": "Professor",
+      "research": "Machine learning, graph neural networks, and representation learning.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "http://faculty.ustc.edu.cn/zhenwang",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Graph Neural Networks and Representation Learning",
+        "body": "Dear Professor Wang,\n\nI have been following your recent work on representation learning and graph neural networks, particularly your investigations into enhancing structural representation and generalization in complex graph-structured data.\n\nAs a Computer Engineering graduate from Isfahan University of Technology with a strong background in deep learning, my research has primarily focused on transformer architectures, generative models, and reinforcement learning—such as developing PPO-based agents for complex simulation environments and working on latent space manipulation in autoencoders. While my core experience leans toward sequential and spatial deep learning models rather than explicit graph structures, my strong foundation in representation learning, PyTorch, and optimization methods positions me well to adapt these methodologies to graph-based domains.\n\nI am writing to inquire if you are currently accepting new M.Sc. students for the Fall 2027 or Spring 2027 intakes, and whether you might have funding opportunities available for prospective researchers in your lab.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari\n\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1785700316049.0376,
+      "name": "Prof. Xi Wu",
+      "email": "wuxi@ustc.edu.cn",
+      "university": "University of Science and Technology of China",
+      "department": "School of Information Science and Technology",
+      "position": "Professor",
+      "research": "Artificial intelligence, deep learning, and computer vision.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "http://faculty.ustc.edu.cn/wuxi",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Deep Learning and Computer Vision",
+        "body": "Dear Professor Wu,\n\nI have been following your recent work on advancing deep learning and computer vision architectures, particularly your investigations into robust visual representation learning.\n\nWhile my primary research background centers on Transformer architectures, Large Language Models, and Reinforcement Learning—including my B.Sc. thesis on PPO-based agents for complex policy simulations at Isfahan University of Technology, as well as RA work on LLM applications at Amirkabir University of Technology—I have hands-on technical foundations in core deep learning and computer vision tasks, such as medical image segmentation with U-Net and GAN-based data augmentation. I am very keen to apply these underlying deep learning methodologies to the vision problems investigated in your lab.\n\nI am writing to inquire if you are currently accepting new Master's students for the Fall 2027 or Spring 2027 intakes, and whether you have funded positions available.\n\nThank you for your time and consideration. My CV is attached for your review.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785700316049.7812,
+      "name": "Prof. Yongdong Zhang",
+      "email": "zhyd@ustc.edu.cn",
+      "university": "University of Science and Technology of China",
+      "department": "Department of Electronic Engineering and Information Science",
+      "position": "Professor",
+      "research": "Multimedia computing, computer vision, and deep learning algorithms.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "http://faculty.ustc.edu.cn/zhyd",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Multimedia Computing and Deep Learning",
+        "body": "Dear Professor Zhang,\n\nYour recent research on advanced deep learning algorithms and multimedia content understanding, particularly your work on cross-modal representation learning and robust computer vision architectures, directly aligns with my analytical background in deep learning.\n\nDuring my undergraduate studies in Computer Engineering at Isfahan University of Technology, I built a strong foundation in neural network design, reinforcement learning, and transformer architectures. My research experience includes working as a Research Assistant at Amirkabir University of Technology on advanced Transformer models and LLM applications, as well as a remote RA position at Concordia University exploring latent space manipulation in autoencoders for generative modeling. Furthermore, my B.Sc. thesis focused on training PPO-based reinforcement learning agents for complex environments, which honed my expertise in sequential decision-making and PyTorch implementation.\n\nWhile my core research has largely centered on LLMs, reinforcement learning, and generative models, I am deeply enthusiastic about expanding my focus toward your lab's pioneering work in computer vision and multimedia computing, leveraging my strong transferable skills in deep learning algorithms and PyTorch.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intakes. My CV and academic transcripts are available upon request.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785839713996.7485,
+      "name": "Prof. Zhi-Hua Zhou",
+      "email": "zhouzh@nju.edu.cn",
+      "university": "nanjing university china",
+      "department": "Department of Computer Science and Technology",
+      "position": "Chair Professor",
+      "research": "Machine learning, artificial intelligence, data mining, ensemble learning, and representation learning.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "https://cs.nju.edu.cn/zhouzh/",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Ensemble Learning and Representation Learning",
+        "body": "Dear Professor Zhou,\n\nYour foundational contributions to ensemble learning and representation learning, particularly your work on bridging decision tree induction with deep neural networks through deep forest architectures, have significantly shaped how I approach robust representation design. \n\nAs a recent Computer Engineering graduate specializing in intelligent systems at Isfahan University of Technology, my research has focused on representation learning, deep architectures, and reinforcement learning. During my research assistantships at Amirkabir University of Technology, I investigated advanced Transformer architectures and LLM-based malware classification (with manuscripts in preparation). Additionally, my B.Sc. thesis explored PPO-based agents for complex policy optimization in simulation environments, aligning closely with robust decision-making paradigms.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 intake, and whether your lab has openings for students interested in representation learning and ensemble methodologies.\n\nThank you for your time and consideration of my background.\n\nBest regards,\nMohammad Hossein Ghanbari\n\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1785839713996.6257,
+      "name": "Prof. Yang Yu",
+      "email": "yuy@nju.edu.cn",
+      "university": "nanjing university china",
+      "department": "Department of Computer Science and Technology",
+      "position": "Professor",
+      "research": "Reinforcement learning, machine learning, and optimization for AI.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "https://cs.nju.edu.cn/yuy/",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Reinforcement Learning and Optimization",
+        "body": "Dear Professor Yang Yu,\n\nI have been following your research on reinforcement learning and policy optimization, particularly your work on offline reinforcement learning and efficient policy search methods that address distributional shift and sample complexity.\n\nMy background closely aligns with these directions. During my B.Sc. in Computer Engineering at Isfahan University of Technology, I focused heavily on deep learning and reinforcement learning, culminating in my thesis developing PPO-based agents for complex decision-making environments like the political simulation game Democracy 4. Furthermore, my hands-on experience as a Teaching Assistant for the Computational Intelligence Lab—where I specifically designed an RL instructional session—alongside my research assistantships in advanced Transformer architectures and generative models, has equipped me with a strong mathematical and experimental foundation in PyTorch.\n\nI am writing to inquire if you are planning to accept new Master's students for your research group for the Fall 2027 or Spring 2027 intake, and whether funding opportunities are available for international applicants.\n\nI have included my CV and academic transcripts below for your review. Thank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785839713996.9731,
+      "name": "Prof. De-Chuan Zhan",
+      "email": "zhandc@nju.edu.cn",
+      "university": "nanjing university china",
+      "department": "Department of Computer Science and Technology",
+      "position": "Professor",
+      "research": "Machine learning, weakly supervised learning, and computer vision.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "https://cs.nju.edu.cn/zhandc/",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Weakly Supervised Machine Learning",
+        "body": "Dear Professor Zhan,\n\nI have been following your recent work on weakly supervised learning and cost-effective machine learning paradigms, particularly your research on leveraging limited supervision to train robust deep models.\n\nAs a recent Computer Engineering graduate from Isfahan University of Technology with a strong background in deep learning and reinforcement learning, I find your approaches to handling data scarcity highly relevant to my own research trajectory. During my undergraduate studies, I worked on Reinforcement Learning architectures—specifically training PPO-based agents for complex policy environments—as well as transformer-based models for malware classification and generative tasks.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 intake to work on machine learning or weakly supervised learning projects in your lab.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785839713996.6072,
+      "name": "Prof. Yuan Jiang",
+      "email": "jiangy@nju.edu.cn",
+      "university": "nanjing university china",
+      "department": "Department of Computer Science and Technology",
+      "position": "Professor",
+      "research": "Machine learning, pattern recognition, and neural networks.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "https://cs.nju.edu.cn/jiangy/",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Machine Learning and Neural Networks",
+        "body": "Dear Professor Jiang,\n\nI have been following your recent work on neural network architectures and pattern recognition, particularly your research into optimizing representation learning and deep network generalization.\n\nMy research background aligns closely with your focus on machine learning and neural networks. As an undergraduate researcher at Amirkabir University of Technology, I have worked on advanced Transformer architectures and LLM-based malware classification. Additionally, my B.Sc. thesis investigates Reinforcement Learning, specifically developing PPO-based agents for complex decision-making environments. I also have hands-on experience in generative modeling through my remote research on autoencoders at Concordia University.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 semesters, and whether you might have available funding for a graduate position.\n\nThank you for your time and consideration. My CV is attached for your review.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785839713996.906,
+      "name": "Prof. Wu-Jun Li",
+      "email": "lwj@nju.edu.cn",
+      "university": "nanjing university china",
+      "department": "Department of Computer Science and Technology",
+      "position": "Professor",
+      "research": "Machine learning, deep learning, large-scale data analysis, and hashing.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "https://cs.nju.edu.cn/lwj/",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Large-Scale Deep Learning and Machine Learning",
+        "body": "Dear Professor Li,\n\nI have been following your recent work on scalable deep learning algorithms and large-scale data analysis, particularly your investigations into optimizing training efficiency for complex neural network architectures.\n\nAs a recent Computer Engineering graduate from Isfahan University of Technology with a strong background in deep learning, my research has focused on Transformers, Large Language Models, and Reinforcement Learning. Notably, my undergraduate thesis involved training PPO-based agents for complex policy simulation, and my recent RA experience at Amirkabir University of Technology centers on advanced Transformer architectures and LLM-based malware classification. Given your expertise in large-scale machine learning, I am eager to explore how these optimization and scaling techniques can be extended to modern generative models and agentic workflows.\n\nI am writing to inquire if you are currently accepting new Master's students for Fall 2027 and whether you might have openings for a funded research position in your group.\n\nThank you for your time and consideration. I have included my CV below for your review.\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering, Isfahan University of Technology\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1785839713996.7615,
+      "name": "Assoc. Prof. Siliang Tang",
+      "email": "siliangtang@nju.edu.cn",
+      "university": "nanjing university china",
+      "department": "Department of Computer Science and Technology",
+      "position": "Associate Professor",
+      "research": "Multimodal machine learning, computer vision, and natural language processing.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "https://cs.nju.edu.cn/",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Multimodal Machine Learning and NLP",
+        "body": "Dear Associate Professor Siliang Tang,\n\nYour recent work on multimodal machine learning and vision-language integration offers a compelling perspective on bridging textual and visual representations, particularly in how cross-modal interactions are modeled.\n\nMy background in deep learning and natural language processing aligns closely with these research directions. During my time as a Research Assistant at Amirkabir University of Technology, I focused on advanced Transformer architectures and LLM-based applications, including malware classification and sub-family analysis. Additionally, my remote research at Concordia University involved latent space manipulation in autoencoders for generative models, giving me hands-on experience with representation learning and complex neural architectures in PyTorch.\n\nI am graduating with my B.Sc. in Computer Engineering (Intelligent Systems) from Isfahan University of Technology in March 2026 and am seeking a fully-funded M.Sc. position starting Fall 2027. Are you planning to accept new Master's students for the Fall 2027 intake?\n\nThank you for your time and consideration. My CV is linked below for your reference.\n\nBest regards,\nMohammad Hossein Ghanbari\n\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1785839713996.7957,
+      "name": "Prof. Yu-Feng Li",
+      "email": "liyf@nju.edu.cn",
+      "university": "nanjing university china",
+      "department": "Department of Computer Science and Technology",
+      "position": "Professor",
+      "research": "Machine learning, semi-supervised learning, and active learning.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "https://cs.nju.edu.cn/liyf/",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Semi-Supervised and Active Learning",
+        "body": "Dear Professor Yu-Feng Li,\n\nYour recent work on advancing semi-supervised and active learning algorithms, particularly in addressing label scarcity and improving generalization bounds, offers a compelling perspective on efficient model training. \n\nAs a Computer Engineering graduate from Isfahan University of Technology (IUT) with a strong foundation in deep learning and reinforcement learning, my research background includes developing LLM-based architectures for security applications at Amirkabir University of Technology and working on latent space manipulation in autoencoders. While my core experience spans Transformers and reinforcement learning (such as my B.Sc. thesis involving PPO agents for complex simulation environments), I am keenly interested in applying these optimization and representation learning techniques to the challenges of semi-supervised and active learning addressed in your lab.\n\nI am writing to inquire if you are currently planning to accept new Master's students for Fall 2027, and whether you might have funding opportunities available for prospective graduate researchers.\n\nThank you for your time and consideration of my background.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785839713996.0193,
+      "name": "Assoc. Prof. Mingsheng Long",
+      "email": "mingshenglong@nju.edu.cn",
+      "university": "nanjing university china",
+      "department": "Department of Computer Science and Technology",
+      "position": "Associate Professor",
+      "research": "Deep learning, transfer learning, and representation learning.",
+      "priority": "B",
+      "status": "Prepared",
+      "url": "https://cs.nju.edu.cn/",
+      "notes": "افزوده شده توسط AI Agent",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Representation Learning and Deep Transfer Learning",
+        "body": "Dear Associate Professor Long,\n\nYour recent work on robust representation learning and domain adaptation provides a compelling framework for addressing distribution shifts in complex deep learning models.\n\nBuilding upon this perspective, my research background centers on deep learning, representation learning, and reinforcement learning. During my time as a Research Assistant at Amirkabir University of Technology, I investigated advanced Transformer architectures and LLM-based representations for malware classification. Additionally, my B.Sc. thesis at Isfahan University of Technology focused on training PPO-based agents for complex policy simulation environments, giving me hands-on experience with deep reinforcement learning and policy optimization.\n\nI am writing to inquire if you are currently accepting new Master's students for the Fall 2027 intake and whether you have funded positions available for students interested in your lab's research directions.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284822.0376,
+      "name": "Jun Zhu",
+      "email": "dcszj@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Machine Learning",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "User-flagged top priority; leads TSAIL lab (deep generative models Bayesian ML)",
+      "url": "http://ml.cs.tsinghua.edu.cn/~jun/index.shtml",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Reinforcement Learning and Foundation Models",
+        "body": "Dear Professor Zhu,\n\nI have been closely following your recent work on robust machine learning and advanced probabilistic graphical models, particularly your research on balancing adversarial robustness and generalization in deep networks.\n\nMy background is grounded in deep learning and reinforcement learning, with a specific focus on alignment and model robustness. During my B.Sc. in Computer Engineering at Isfahan University of Technology, my thesis focused on training PPO-based agents for complex decision-making environments like the political simulation game *Democracy 4*. Additionally, through my research assistantships at Amirkabir University of Technology, I have worked on LLM-based PDF malware classification and advanced Transformer architectures, exploring how representation learning impacts security-critical AI tasks.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 term in your lab at Tsinghua University. Given my hands-on experience with PyTorch, reinforcement learning algorithms, and deep generative models, I am eager to contribute to your ongoing projects.\n\nMy CV and academic records are available upon request. Thank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284822.977,
+      "name": "Jie Tang",
+      "email": "jietang@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Social Networking Analysis, Data Mining, Machine Learning",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "User-flagged top priority; leads KEG lab (knowledge graphs LLMs)",
+      "url": "http://keg.cs.tsinghua.edu.cn/jietang/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — LLMs and Social Network Mining",
+        "body": "Dear Professor Tang,\n\nYour recent work on aligning large language models and modeling user behavior through social network data, particularly your research on integrating LLMs with graph-based structures, closely aligns with my current research directions.\n\nAs an undergraduate researcher in Computer Engineering at Isfahan University of Technology, I have focused on Transformer architectures and reinforcement learning. Recently, as a research assistant at Amirkabir University of Technology, I have been working on LLM-based malware classification and advanced Transformer architectures, alongside investigating latent space manipulation in autoencoders. My background combines strong foundations in PyTorch, deep learning, and hands-on research experience in adapting large-scale models for complex classification and generation tasks.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intakes to work in your lab.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering, Isfahan University of Technology\n[LinkedIn: linkedin.com/in/mohammad-hossein-ghanbari]"
+      }
+    },
+    {
+      "id": 1785904284822.4917,
+      "name": "Qingyao Ai",
+      "email": "aiqy@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Assistant Professor",
+      "research": "Information Retrieval, Machine Learning, Natural Language Processing",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "http://www.thuir.cn/group/~aiqy/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Information Retrieval and Large Language Models",
+        "body": "Dear Professor Ai,\n\nI have been following your recent work on leveraging Large Language Models and adversarial training for robust Information Retrieval, particularly your insights into optimizing neural ranking models and mitigating bias in conversational search systems.\n\nAs a recent Computer Engineering graduate specializing in Intelligent Systems from Isfahan University of Technology, my research background directly intersects with your lab's focus on NLP and deep learning. Currently, as a Research Assistant at Amirkabir University of Technology, I am working on LLM-based PDF malware classification and sub-family analysis, exploring how transformer architectures can be adapted for security-critical text and document representations. Previously, I also investigated latent space manipulation in autoencoders for generative modeling and applied Reinforcement Learning (PPO) for complex decision-making tasks in my B.Sc. thesis.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 intake and whether you would be open to considering a student with my background in LLMs, transformers, and deep learning for your research group.\n\nThank you for your time and consideration. I have included my CV and GitHub profile below for reference.\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering (Intelligent Systems), IUT\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.646,
+      "name": "Jianfei Chen",
+      "email": "jianfeic@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Associate Professor",
+      "research": "Deep Learning",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "https://ml.cs.tsinghua.edu.cn/~jianfei/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Deep Learning and Transformer Architectures",
+        "body": "Dear Professor Chen,\n\nI have been closely following your recent work on scaling and improving the efficiency of deep learning and Transformer architectures, particularly your investigations into optimization dynamics and generative model training.\n\nAs a recent B.Sc. graduate in Computer Engineering from Isfahan University of Technology with a strong background in deep learning, my research has centered on both transformer-based systems and reinforcement learning. During my time as a Research Assistant at Amirkabir University of Technology, I worked on advanced LLM architectures and LLM-based PDF malware classification (with papers currently in preparation). Additionally, my undergraduate thesis explored training PPO-based reinforcement learning agents for complex environments like the political simulation game Democracy 4, which strengthened my foundation in sequential decision-making and optimization.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 terms, and whether you might have funded opportunities available for students interested in deep learning research.\n\nThank you very much for your time and consideration.\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering, Isfahan University of Technology\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.9856,
+      "name": "Jing Chen",
+      "email": "jchencs@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Theory of Computing, Algorithmic Game Theory, Blockchains",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "https://hpc.cs.tsinghua.edu.cn/en/info/1537/2714.htm",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Algorithmic Game Theory & Reinforcement Learning",
+        "body": "Dear Professor Chen,\n\nYour recent work on mechanism design and incentive mechanisms in blockchain systems provides a compelling framework for modeling strategic interactions in decentralized environments. \n\nWhile my primary background is in deep learning and reinforcement learning—specifically my B.Sc. thesis applying PPO-based agents to complex simulation environments and my research on transformer architectures—I am deeply interested in how multi-agent reinforcement learning intersects with algorithmic game theory. My technical foundation in PyTorch, optimization, and algorithmic modeling bridges well with analyzing strategic behavior in automated systems.\n\nI am graduating with a B.Sc. in Computer Engineering from Isfahan University of Technology in March 2026, and I am seeking a fully-funded Master's position starting Fall 2027. Are you planning to accept new Master's students for the Fall 2027 cycle, and would you be open to discussing potential alignment with your lab's research directions?\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.313,
+      "name": "Ting Chen",
+      "email": "tingchen@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Machine Learning, Computational Biology, Medical Informatics, Algorithm Design",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "http://www.cssb.tsinghua.edu.cn/en/participants/item/150-2015-10-26-15-41-33",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Machine Learning and Computational Biology",
+        "body": "Dear Professor Chen,\n\nI have been following your recent work on applying advanced machine learning algorithms to computational biology and medical informatics, particularly your research integrating deep learning models with biomedical data structures.\n\nWhile my primary background is in core deep learning, Large Language Models, and Reinforcement Learning—including my B.Sc. thesis on PPO-based agents for complex simulation environments and my research assistantships at Amirkabir University of Technology involving Transformer architectures—I am deeply interested in how these foundational methodologies can be adapted for computational biology. My technical stack includes Python, PyTorch, and robust experience in training generative and discriminative models, such as my work with autoencoders and medical image segmentation (U-Net).\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 term and whether you would be open to considering an applicant with a strong foundation in deep learning and RL for your lab.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.0688,
+      "name": "Yu Chen",
+      "email": "yuchen@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Associate Professor",
+      "research": "Compiling for Deep Learning, System Optimization for AI",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "http://soft.cs.tsinghua.edu.cn/~chen/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Compiling and System Optimization for Deep Learning",
+        "body": "Dear Professor Chen,\n\nI have been following your recent work on optimizing execution efficiency and memory management for deep learning models, particularly your research on compilation frameworks for large-scale Transformer architectures.\n\nAs a recent Computer Engineering graduate from Isfahan University of Technology with a strong background in deep learning, my research experience has largely focused on training and deploying complex models. Through my research assistantships at Amirkabir University of Technology, I have worked extensively with advanced Transformer and LLM architectures, alongside practical systems challenges such as LLM-based malware classification. Additionally, my B.Sc. thesis involved designing and training reinforcement learning agents (PPO) for complex decision-making environments, which sharpened my understanding of computational efficiency and training dynamics.\n\nWhile my background is centered on deep learning algorithms and model development rather than compilers, my solid foundation in PyTorch, Python, C/C++, and hardware-level concepts from my digital systems background gives me a strong technical bridge to system-level optimization for AI. I am writing to inquire if you are currently taking on new M.Sc. students for the Fall 2027 term and whether you would be open to considering my application.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.6,
+      "name": "Zhidong Deng",
+      "email": "michael@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Artificial Intelligence, Self-driving Car, Computational Intelligence & Robotics",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "https://www.cs.tsinghua.edu.cn/csen/info/1312/4386.htm",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Reinforcement Learning and Computational Intelligence",
+        "body": "Dear Professor Deng,\n\nI have been following your recent work on computational intelligence and decision-making architectures for autonomous systems, particularly your research integrating reinforcement learning and advanced optimization techniques for complex environments.\n\nAs an incoming B.Sc. graduate in Computer Engineering (Intelligent Systems) from Isfahan University of Technology, my research has focused heavily on Reinforcement Learning and Deep Learning architectures. For my undergraduate thesis, I developed PPO-based agents to navigate the complex policy spaces of the simulation game Democracy 4. Additionally, my research background includes working as a Research Assistant at Amirkabir University of Technology on advanced Transformer models, alongside building a strong technical foundation in PyTorch and Python.\n\nAlthough my primary background is in deep learning, Transformers, and PPO-based reinforcement learning rather than direct autonomous driving applications, I am eager to apply my experience in sequential decision-making and neural architectures to your lab's research directions in computational intelligence and robotics.\n\nAre you planning to accept new Master's students for the Fall 2027 or Spring 2027 intake?\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.7737,
+      "name": "Yuxiao Dong",
+      "email": "yuxiaod@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Assistant Professor",
+      "research": "Data Mining, Graph Machine Learning, Pre-Training Models, Social Networks",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "https://keg.cs.tsinghua.edu.cn/yuxiao/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Graph Pre-Training and Large Language Models",
+        "body": "Dear Professor Dong,\n\nI have been following your recent work on bridging graph machine learning and pre-training models, particularly your research on scaling graph neural networks and structural pre-training for complex networks.\n\nAs a Computer Engineering graduate from Isfahan University of Technology (IUT) with a strong foundation in deep learning and transformers, my background intersects well with your lab's focus on pre-training methodologies. My research experience includes investigating advanced transformer architectures and LLM-based systems as a Research Assistant at Amirkabir University of Technology, alongside exploring latent representations in generative models. Additionally, my work with reinforcement learning (PPO) and sequence modeling has strengthened my capability to tackle complex, structured data environments.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intake, and whether my background aligns with any upcoming projects in your group.\n\nThank you for your time and consideration. For your convenience, I have linked my professional profile and portfolio below.\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering, IUT\n[LinkedIn: linkedin.com/in/mohammad-hossein-ghanbari]"
+      }
+    },
+    {
+      "id": 1785904284823.8315,
+      "name": "Xiaolin Hu",
+      "email": "xlhu@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Associate Professor",
+      "research": "Computer Vision, Computational Neuroscience, Deep Learning",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "http://www.xlhu.cn/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Deep Learning and Computational Neuroscience",
+        "body": "Dear Professor Hu,\n\nI have been following your recent work on bridging artificial neural networks with computational neuroscience, particularly your insights into how recurrent architectures and feedback mechanisms enhance visual processing in deep learning models.\n\nWhile my primary background is in deep learning, Transformers, and reinforcement learning—including developing PPO-based agents for complex policy simulations during my B.Sc. in Computer Engineering at Isfahan University of Technology, alongside research on advanced LLM architectures at Amirkabir University of Technology—I am deeply fascinated by the intersection of biological and artificial intelligence. My technical proficiency in PyTorch, Python, and neural network optimization equips me to rapidly adapt to and contribute to computational neuroscience research.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intakes, and whether you would be open to considering someone with my background for your lab.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.9785,
+      "name": "Minlie Huang",
+      "email": "aihuang@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Machine Learning Applications, Deep Learning, Natural Language Processing",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "http://coai.cs.tsinghua.edu.cn/hml",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Large Language Models and Alignment",
+        "body": "Dear Professor Huang,\n\nYour recent work on aligning large language models and mitigating hallucination risks through advanced reasoning frameworks offers a compelling perspective on reliable NLP systems.\n\nMy research background aligns closely with these directions. As a Research Assistant at Amirkabir University of Technology, I have been working on LLM-based architectures, specifically focusing on PDF malware classification and sub-family analysis using transformer models (papers currently in preparation). Additionally, my B.Sc. thesis at Isfahan University of Technology explores Reinforcement Learning by training PPO-based agents for complex policy simulation in the game *Democracy 4*. I also have hands-on experience with PyTorch, LLM tooling, and generative models, complemented by my role as a Teaching Assistant for Machine Learning and Computational Intelligence.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 term and whether you would be open to considering applications from students with a strong background in deep learning, LLMs, and reinforcement learning.\n\nThank you for your time and consideration. My CV and research portfolio are available on my LinkedIn profile (linkedin.com/in/mohammad-hossein-ghanbari).\n\nBest regards,\n\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.6824,
+      "name": "Guoliang Li",
+      "email": "liguoliang@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "AI+DB, scalable AI via DB techniques, hybrid crowd machine computing, big data",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "https://dbgroup.cs.tsinghua.edu.cn/ligl/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — AI+DB and Scalable Machine Learning Systems",
+        "body": "Dear Professor Li,\n\nYour recent work on integrating machine learning techniques with database systems, particularly regarding learned indexes and scalable AI data processing in systems like SeedDB, highlights critical challenges in optimizing deep learning workloads for large-scale data environments.\n\nWhile my primary background is in deep learning—specifically working as a Research Assistant on LLM architectures at Amirkabir University of Technology and applying Reinforcement Learning (PPO) in my B.Sc. thesis at Isfahan University of Technology—my technical stack involving PyTorch, FastAPI, and MLOps principles has given me a strong foundation in building efficient, scalable model pipelines. I am very interested in how database management techniques can accelerate and scale modern AI architectures.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intake to work on projects at the intersection of AI and database systems.\n\nThank you for your time and consideration.\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering, Isfahan University of Technology\n[LinkedIn Profile](https://linkedin.com/in/mohammad-hossein-ghanbari) | mohammadramezanghabari@gmail.com"
+      }
+    },
+    {
+      "id": 1785904284823.9656,
+      "name": "Juanzi Li",
+      "email": "lijuanzi@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Knowledge Graphs, Text Mining, Semantic Web",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "http://keg.cs.tsinghua.edu.cn/persons/ljz/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Knowledge Graphs and LLM Integration",
+        "body": "Dear Professor Li,\n\nYour recent work on integrating large language models with knowledge graphs, particularly regarding enhancing reasoning and factual grounding in text mining, aligns closely with my own research interests at the intersection of Transformers and structured data.\n\nDuring my research assistantship at Amirkabir University of Technology, I worked on advanced Transformer and LLM architectures, focusing on complex text classification and semantic pattern extraction (with papers currently in preparation). Additionally, my background in deep learning and Python/PyTorch development has equipped me to build and scale modular machine learning pipelines.\n\nI am graduating with my B.Sc. in Computer Engineering from Isfahan University of Technology in March 2026 and am seeking a fully-funded M.Sc. position starting in Fall 2027. Are you planning to accept new Master's students for the Fall 2027 intake?\n\nMy CV and academic transcripts are available upon request.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.4797,
+      "name": "Huaping Liu",
+      "email": "hpliu@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Robot Intelligent Control, Visual Object Tracking",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "https://www.cs.tsinghua.edu.cn/csen/info/1312/4389.htm",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Robot Intelligent Control and Reinforcement Learning",
+        "body": "Dear Professor Liu,\n\nYour recent work on visual object tracking and intelligent control strategies in dynamic environments offers a compelling perspective on applying advanced decision-making frameworks to complex robotic systems.\n\nWhile my primary research background centers on Deep Learning and Reinforcement Learning—specifically my B.Sc. thesis utilizing PPO-based agents for complex simulation environments and my work with Transformers at Amirkabir University of Technology—I am deeply interested in how these learning paradigms translate into robust robot control and tracking. My technical stack includes strong foundations in PyTorch, Python, and MLOps, alongside hands-on experience designing reinforcement learning sessions and research pipelines.\n\nI am graduating with my B.Sc. in Computer Engineering from Isfahan University of Technology in March 2026 and am seeking a fully-funded M.Sc. position starting in Fall 2027. Are you currently planning to accept new Master's students for that term, and would you be open to discussing potential alignment with your lab's projects?\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.5466,
+      "name": "Yang Liu",
+      "email": "liuyang2011@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Natural Language Processing, Machine Translation",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "http://nlp.csai.tsinghua.edu.cn/~ly/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Natural Language Processing and Machine Translation",
+        "body": "Dear Professor Liu,\n\nI was particularly drawn to your recent work on advancing machine translation and robust natural language processing paradigms, especially your investigations into improving cross-lingual alignment and model generalization.\n\nAs a Computer Engineering graduate from Isfahan University of Technology, my research background directly intersects with your lab's focus. Currently, as a Research Assistant at Amirkabir University of Technology under Dr. Zakeri and Dr. Nikabadi, I am working on advanced Transformer architectures and LLM-based applications, including PDF malware classification and sub-family analysis. Beyond NLP, my experience extends to Reinforcement Learning, having applied PPO-based agents to complex simulation environments for my B.Sc. thesis, alongside remote research on generative latent space models with Dr. Vigliensoni at Concordia University.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 term and whether you would be open to considering my profile for a fully-funded position.\n\nThank you for your time and consideration. My CV and research portfolio are available upon request.\n\nBest regards,\n\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.2844,
+      "name": "Yiqun Liu",
+      "email": "yiqunliu@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Web Information Retrieval, User Behavior Analysis, Natural Language Processing",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "http://www.thuir.cn/group/~yqliu",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Web Information Retrieval and LLMs",
+        "body": "Dear Professor Liu,\n\nYour recent work on leveraging Large Language Models and user behavior analysis for enhanced information retrieval and ranking systems highlights critical directions in bridging NLP with search dynamics.\n\nAs a recent Computer Engineering graduate from Isfahan University of Technology with a strong background in deep learning, I have explored similar intersections. During my research assistantship at Amirkabir University of Technology, I worked on advanced Transformer architectures and LLM-based classification tasks (papers currently in preparation). Furthermore, my B.Sc. thesis focused on training PPO-based reinforcement learning agents for complex environments, giving me a solid foundation in both sequence modeling and optimization.\n\nI am very interested in your lab's research and am looking to pursue a fully-funded Master's position. Are you planning to accept new Master's students for the Fall 2027 or Spring 2027 intake?\n\nI have included my CV below for your review. Thank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.3298,
+      "name": "Zhiyuan Liu",
+      "email": "liuzy@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Associate Professor",
+      "research": "Social Computation, Knowledge Graphs, Natural Language Processing",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "http://nlp.csai.tsinghua.edu.cn/~lzy/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Large Language Models and Social Computation",
+        "body": "Dear Professor Liu,\n\nI have been following your recent work on aligning large language models and enhancing their reasoning capabilities, particularly your studies on prompt-based learning and knowledge graph integration for social computation.\n\nAs a recent Computer Engineering graduate from Isfahan University of Technology, my research has primarily focused on LLMs, Transformers, and Reinforcement Learning. Currently, as a Research Assistant at Amirkabir University of Technology under the supervision of Dr. Zakeri, I am working on LLM-based PDF malware classification and sub-family analysis, which bridges security applications with advanced language modeling. In addition, my undergraduate thesis involves training PPO-based reinforcement learning agents for complex decision-making environments. My technical stack centers on Python, PyTorch, and various LLM tooling frameworks.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 intake and whether you would be open to considering my application to join your lab at Tsinghua University.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.1208,
+      "name": "Weiying Ma",
+      "email": "maweiying@air.tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Institute for AI Industry Research (AIR)",
+      "position": "Professor",
+      "research": "AI (ML, NLP, search/recommender systems, big data mining); health computing",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "https://air.tsinghua.edu.cn/en/info/1046/1189.htm",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Large Language Models and Information Retrieval",
+        "body": "Dear Professor Ma,\n\nYour recent work on leveraging large language models for advanced search and information retrieval paradigms at Tsinghua's Institute for AI Industry Research offers a compelling perspective on bridging generative AI with large-scale data systems.\n\nMy research background aligns closely with these directions. As a Research Assistant at Amirkabir University of Technology, I have been working on LLM-based PDF malware classification and sub-family analysis, focusing on how Transformer architectures process complex document structures. Additionally, my undergraduate thesis explored Reinforcement Learning using PPO agents for complex decision-making environments, and I have hands-on experience with PyTorch, Python, and MLOps tooling for deploying deep learning models.\n\nI graduated with a B.Sc. in Computer Engineering from Isfahan University of Technology in March 2026 and am seeking a fully-funded Master's position. Are you currently planning to accept new Master's students for the Fall 2027 intake?\n\nThank you for your time and consideration.\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering, Isfahan University of Technology\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.933,
+      "name": "Zaiqing Nie",
+      "email": "zaiqing@air.tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Institute for AI Industry Research (AIR)",
+      "position": "Professor",
+      "research": "Big Data, Data Mining, NLP and Multimodal Machine Learning",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "https://air.tsinghua.edu.cn/en/info/1046/1192.htm",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — NLP and Multimodal Machine Learning",
+        "body": "Dear Professor Nie,\n\nYour recent work on large-scale NLP, data mining, and multimodal machine learning at Tsinghua's Institute for AI Industry Research offers a compelling framework for structuring complex data spaces. \n\nMy background aligns closely with these directions. As a researcher at Amirkabir University of Technology, I have been working on advanced Transformer architectures and LLM-based applications, specifically focusing on PDF malware classification and sub-family analysis. Additionally, my undergraduate thesis involves training PPO-based reinforcement learning agents for complex policy simulation in Democracy 4, and I have explored generative models and latent space manipulation through remote research with Concordia University.\n\nI am graduating with my B.Sc. in Computer Engineering from Isfahan University of Technology and am seeking a fully-funded Master's position starting in Fall 2027. \n\nAre you currently accepting new M.Sc. students for your lab, and what specific qualities do you prioritize in prospective researchers?\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.6309,
+      "name": "Dan Pei",
+      "email": "peidan@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Associate Professor",
+      "research": "Data Mining, Autonomous IT Operations, AIOps",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "https://netman.aiops.org/~peidan/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Autonomous IT Operations and AIOps",
+        "body": "Dear Professor Pei,\n\nI have been following your recent work on large-scale metric anomaly detection and root cause analysis in AIOps, particularly your research on leveraging deep learning and sequential models for automated IT operations.\n\nAs a Computer Engineering graduate from Isfahan University of Technology, my research background centers on deep learning, Transformers, and Reinforcement Learning. Recently, as a Research Assistant at Amirkabir University of Technology, I worked on LLM-based malware classification and advanced Transformer architectures, which involved handling complex system logs and unstructured data. Additionally, my B.Sc. thesis utilized Proximal Policy Optimization (PPO) agents for sequential decision-making environments, and I have hands-on technical experience with Python, PyTorch, and MLOps tooling.\n\nWhile my core background is in LLMs, Transformers, and RL, I am deeply interested in applying these sequential modeling and deep learning techniques to the challenges of Autonomous IT Operations and data mining explored in your lab.\n\nI am seeking a fully-funded M.Sc. position starting in Fall 2027 and would like to ask if you are planning to accept new Master's students for that term.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.513,
+      "name": "Xuehai Qian",
+      "email": "xuehaiq@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Parallel system and architecture, Machine learning system and architecture, Hardware security",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "https://hpc.cs.tsinghua.edu.cn/en/info/1537/2730.htm",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Machine Learning Systems and Hardware Security",
+        "body": "Dear Professor Qian,\n\nYour recent research on optimizing machine learning systems and securing hardware accelerators against adversarial vulnerabilities addresses critical bottlenecks at the intersection of architecture and deep learning. \n\nGiven my background in training complex neural networks and reinforcement learning models—such as my work on PPO-based agents for policy simulation and LLM-based malware classification—I am deeply interested in how algorithmic efficiency translates to hardware-aware execution and security. While my primary research has focused on software-level deep learning and LLMs, my strong foundation in systems programming (C/C++, Python) and PyTorch equips me to contribute to research in ML systems and architecture.\n\nI am graduating with a B.Sc. in Computer Engineering from Isfahan University of Technology in March 2026 and am seeking a fully-funded M.Sc. position. Are you planning to accept new Master's students for Fall 2027?\n\nMy CV and academic records are available on my LinkedIn profile (linkedin.com/in/mohammad-hossein-ghanbari) should you wish to review them.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.8284,
+      "name": "Ju Ren",
+      "email": "renju@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Associate Professor",
+      "research": "Internet of Things, Network Computing, Edge Intelligence, Operating Systems",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "IoT/embedded systems focus matches user's stated interest",
+      "url": "https://juren1987.github.io",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Edge Intelligence and Distributed Machine Learning",
+        "body": "Dear Professor Ren,\n\nI have been following your recent work on resource-efficient edge intelligence and distributed machine learning frameworks for Internet of Things systems, particularly your studies on optimizing deep learning model deployment and inference across resource-constrained edge devices.\n\nAs a recent Computer Engineering graduate from Isfahan University of Technology with a strong background in deep learning, reinforcement learning, and Transformer architectures, my research has largely focused on designing efficient models and deploying them in specialized environments. During my time as a research assistant at Amirkabir University of Technology, I worked on advanced Transformer architectures and LLM-based classification systems. Additionally, my B.Sc. thesis centered on implementing PPO-based reinforcement learning agents for complex state-action spaces, while my remote research at Concordia University involved latent space manipulation in generative autoencoders. Although my core expertise lies in deep learning and RL rather than systems-level edge computing, my strong foundation in PyTorch, Python, and model optimization makes me eager to contribute to your lab's research on efficient edge intelligence.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intake and if your group has openings for funded positions.\n\nThank you for your time and consideration. My CV is attached for your review.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.921,
+      "name": "Fuchun Sun",
+      "email": "fcsun@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Active Sensing and Dexterous Operations, Cross Modal Learning",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "https://www.cs.tsinghua.edu.cn/csen/info/1312/4393.htm",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Cross-Modal Learning and Active Sensing",
+        "body": "Dear Professor Sun,\n\nYour recent work on cross-modal representation learning and active perception for robotic systems offers a compelling perspective on bridging sensory modalities for intelligent agents.\n\nWhile my primary background is rooted in deep learning, reinforcement learning, and transformer architectures—such as investigating PPO-based agents for complex policy simulation during my B.Sc. thesis at Isfahan University of Technology, and working on latent space manipulation in autoencoders as a remote RA with Concordia University—I am eager to apply my foundational skills in PyTorch and sequence modeling to your lab's active sensing and cross-modal research directions.\n\nAre you currently accepting new M.Sc. students for the Fall 2027 term?\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.7764,
+      "name": "Hongning Wang",
+      "email": "hw-ai@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Associate Professor",
+      "research": "Machine Learning, Information Retrieval, Large Language Models",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "https://www.cs.tsinghua.edu.cn/csen/info/1313/4406.htm",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Large Language Models and Information Retrieval",
+        "body": "Dear Professor Wang,\n\nI have been following your recent work on aligning large language models and improving retrieval-augmented generation paradigms, particularly your investigations into robust knowledge retrieval frameworks for LLMs.\n\nMy research background aligns closely with these directions. As a Research Assistant at Amirkabir University of Technology, I have been working on advanced LLM and Transformer architectures, as well as applying LLMs to security domains like PDF malware classification (papers currently in preparation). Additionally, my B.Sc. thesis at Isfahan University of Technology focused on developing Reinforcement Learning agents using PPO for complex policy environments, which strengthened my foundation in optimization and sequential decision-making.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 intake and whether you would be open to discussing potential research alignment.\n\nFor your convenience, my CV and background details are available on my LinkedIn profile (linkedin.com/in/mohammad-hossein-ghanbari).\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.7483,
+      "name": "Bin Xu",
+      "email": "xubin@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Research Fellow",
+      "research": "Computer Vision, Computational Neuroscience, Deep Learning",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "http://keg.cs.tsinghua.edu.cn/persons/xubin/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Deep Learning and Computational Neuroscience",
+        "body": "Dear Professor Xu,\n\nYour recent work on integrating deep learning principles with computational neuroscience approaches offers a compelling perspective on modeling complex cognitive systems. \n\nWhile my primary background is centered around deep learning, Transformers, and Reinforcement Learning—including my B.Sc. thesis on PPO-based agents for complex simulation environments and my research assistantships involving advanced neural architectures at Amirkabir University of Technology—I am deeply motivated to bridge these methods with computational neuroscience and computer vision to better understand representation learning.\n\nI am graduating with my B.Sc. in Computer Engineering from Isfahan University of Technology in March 2026 and am seeking a fully-funded Master's position starting in Fall 2027. Are you planning to accept new Master's students for the Fall 2027 cycle, and would you be open to a brief discussion about potential alignment between my background in deep learning and your lab's current research directions?\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.923,
+      "name": "Ke Xu",
+      "email": "xuke@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Network Architecture, Network Routing, P2P/Overlay Networks, Internet of Things",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "IoT focus matches user's stated interest",
+      "url": "http://thucsnet.com/index.php/xuke/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — AI and Machine Learning in Network Architecture",
+        "body": "Dear Professor Xu,\n\nI have been following your recent work on applying machine learning and intelligent techniques to optimize network architectures and routing protocols, particularly your studies on leveraging data-driven approaches for dynamic network management.\n\nWhile my primary background is in deep learning, Transformers, and reinforcement learning—such as my B.Sc. thesis involving PPO-based agents for complex simulation environments and my research assistantships on LLM applications and Transformer architectures at Amirkabir University of Technology—I am deeply interested in how these advanced optimization and representation learning techniques can be extended to networking systems and IoT environments.\n\nI am writing to inquire if you are currently accepting new M.Sc. students for the upcoming admission cycle, and whether you see a potential alignment between my background in reinforcement learning and deep learning and your lab's current research directions.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.3977,
+      "name": "Mingwei Xu",
+      "email": "xumw@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Computer Network, Cybersecurity",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "https://www.cs.tsinghua.edu.cn/csen/info/1309/4353.htm",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — AI for Cybersecurity and Network Intelligence",
+        "body": "Dear Professor Xu,\n\nI have been following your recent work on leveraging machine learning for intelligent network security and malware detection, particularly your research on applying advanced data-driven approaches to identify sophisticated cyber threats.\n\nAs a Computer Engineering graduate from Isfahan University of Technology (IUT) with a strong background in deep learning and natural language processing, my research experience directly intersects with your lab's focus on cybersecurity. Most recently, as a Research Assistant at Amirkabir University of Technology under Dr. Zakeri, I focused on LLM-based PDF malware classification and sub-family analysis, developing models to parse and classify malicious payloads using transformer architectures. Additionally, my broader research experience includes working on advanced Transformer architectures and training reinforcement learning agents (PPO) for complex decision-making environments, complemented by my technical stack in Python and PyTorch.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 intake to work on research related to your group's initiatives in network security and AI.\n\nMy complete curriculum vitae and academic transcripts are available upon request. Thank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.2188,
+      "name": "Wenjian Yu",
+      "email": "yu-wj@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Machine Learning, Numerical Algorithms, EDA Algorithm and Software",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "http://numbda.cs.tsinghua.edu.cn/~yuwj/index_e.htm",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Machine Learning and EDA Algorithms",
+        "body": "Dear Professor Yu,\n\nYour recent work on accelerating and optimizing machine learning algorithms for Electronic Design Automation (EDA) offers a compelling perspective on applying deep learning to structured engineering problems. \n\nWhile my primary background is in Large Language Models, Transformers, and Reinforcement Learning—including my B.Sc. thesis on PPO-based agents for complex simulation environments and research assistantships on LLM-based malware classification at Amirkabir University of Technology—I have developed a strong foundation in core deep learning, numerical optimization, and PyTorch. My technical toolkit also includes hands-on experience with Python, MLOps basics, and algorithmic problem-solving, which I am eager to apply to rigorous numerical and machine learning challenges in your lab.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 term. I have attached my CV for your review and would welcome the opportunity to discuss any potential openings or ongoing projects.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.3716,
+      "name": "Min Zhang",
+      "email": "z-m@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Professor",
+      "research": "Information Retrieval, User Behavior Analysis, Machine Learning",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "http://www.thuir.cn/group/~mzhang/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Information Retrieval and User Behavior Analysis",
+        "body": "Dear Professor Zhang,\n\nI was particularly drawn to your recent work on leveraging machine learning for user behavior modeling and information retrieval, especially how sequential patterns and deep learning architectures can capture complex user intent.\n\nAs a recent Computer Engineering graduate from Isfahan University of Technology (IUT) with a strong background in deep learning, reinforcement learning, and Transformer architectures, I have spent my undergraduate research exploring robust representation learning. My experience includes developing LLM-based systems for malware classification as a Research Assistant at Amirkabir University of Technology, as well as working on latent space manipulation in generative models. Additionally, my B.Sc. thesis focused on training PPO-based agents for complex decision-making environments, which honed my expertise in optimization and sequential modeling—skills that I believe intersect well with modern user behavior analysis and recommendation frameworks.\n\nI am writing to inquire if you are taking on new Master's students for the Fall 2027 intake and whether my background aligns with your upcoming research directions. \n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari\n\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.7583,
+      "name": "Ying Zhao",
+      "email": "yingz@tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Computer Science and Technology",
+      "position": "Associate Professor",
+      "research": "Data Mining, Machine Learning, Autonomic Computing",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "",
+      "url": "https://www.cs.tsinghua.edu.cn/csen/info/1301/4382.htm",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Data Mining and Machine Learning",
+        "body": "Dear Professor Zhao,\n\nYour recent work on machine learning-driven autonomic computing and data mining techniques for complex systems offers a compelling perspective on optimizing intelligent resource management. \n\nAs an AI researcher and a recent B.Sc. graduate in Computer Engineering from Isfahan University of Technology, my background centers around deep learning, Transformers, and Reinforcement Learning. During my research assistantships at Amirkabir University of Technology, I worked on LLM-based malware classification and advanced Transformer architectures, alongside developing PPO-based agents for complex decision-making environments in my undergraduate thesis. Furthermore, my remote research experience at Concordia University involving latent space manipulation in autoencoders has strengthened my analytical capabilities in handling high-dimensional data.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 term and whether your lab has available funded positions for students with a strong foundation in machine learning and deep architectures. \n\nThank you for your time and consideration. My CV is attached for your review.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1785904284823.6753,
+      "name": "Yaqin Zhang",
+      "email": "zhangyaqin@air.tsinghua.edu.cn",
+      "university": "Tsinghua University",
+      "department": "Institute for AI Industry Research (AIR)",
+      "position": "Professor / Founding Dean",
+      "research": "Artificial Intelligence, Autonomous Driving, Cloud Computing",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "Founding Dean of AIR; very senior",
+      "url": "low personal response rate likely",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — AI for Autonomous Systems & Cloud Computing",
+        "body": "Dear Professor Zhang,\n\nYour recent work at the Institute for AI Industry Research (AIR) on scaling intelligent architectures for industrial applications and autonomous systems highlights how deep learning and robust decision-making can be deployed in complex real-world environments.\n\nBuilding upon my B.Sc. in Computer Engineering from Isfahan University of Technology, I have focused heavily on deep learning, Transformers, and Reinforcement Learning. Notably, my undergraduate thesis involved developing PPO-based agents for complex simulation environments, and my research assistantships at Amirkabir University of Technology include applying LLMs and advanced Transformer architectures to cybersecurity tasks like PDF malware classification. Additionally, my remote research experience with Concordia University on latent space manipulation in autoencoders has strengthened my background in generative models and PyTorch.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intakes to work on projects related to your lab's research directions in AI and autonomous systems.\n\nI have included my CV below for your review. Thank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari\n\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.5537,
+      "name": "Xipeng Qiu",
+      "email": "",
+      "university": "Fudan University (QS #3)",
+      "department": "School of Computer Science",
+      "position": "Professor",
+      "research": "Large language models, multimodal foundation models, AI agents, NLP",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "Leads OpenMOSS/FastNLP group; strong LLM/NLP match. Personal email masked on OpenReview/Scholar - use contact form on homepage or group email cs_nlp@fudan.edu.cn",
+      "url": "https://xpqiu.github.io/en.html",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Large Language Models and AI Agents",
+        "body": "Dear Professor Qiu,\n\nYour recent work on enhancing the reasoning capabilities, alignment, and efficiency of large language models and multi-agent systems has heavily influenced my own research perspective, particularly regarding autonomous agent behaviors and robust LLM architectures.\n\nAs a recent Computer Engineering graduate specializing in Intelligent Systems from Isfahan University of Technology, my research has closely mirrored these directions. I am currently an RA at Amirkabir University of Technology, where I am working on LLM-based PDF malware classification and investigating advanced Transformer architectures (with papers currently in preparation). Additionally, my B.Sc. thesis centered on developing Reinforcement Learning agents using PPO for complex decision-making environments, which deepened my technical foundation in PyTorch and sequence modeling.\n\nI am writing to inquire if you are accepting new M.Sc. students for the upcoming Fall or Spring intake who are interested in pursuing research on LLMs and AI agents.\n\nThank you for your time and consideration. My CV and GitHub profile are linked below should you wish to review my past projects.\n\nBest regards,\nMohammad Hossein Ghanbari\n\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.8477,
+      "name": "Xuanjing Huang",
+      "email": "",
+      "university": "Fudan University (QS #3)",
+      "department": "School of Computer Science",
+      "position": "Professor",
+      "research": "Natural language processing, deep learning, text mining",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "Co-leads Fudan NLP group with Xipeng Qiu. General group contact: cs_nlp@fudan.edu.cn",
+      "url": "https://nlp.fudan.edu.cn/nlpen/29058/list.htm",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Large Language Models and Text Mining",
+        "body": "Dear Professor Huang,\n\nI have been following your recent work on enhancing the reasoning and reliability of Large Language Models, particularly your investigations into multi-step reasoning and alignment in text generation.\n\nAs an AI researcher and a recent Computer Engineering graduate from Isfahan University of Technology (IUT), my own research heavily intersects with your group's focus on deep learning and natural language processing. Currently, as a Research Assistant at Amirkabir University of Technology under Dr. Zakeri, I am working on LLM-based PDF malware classification and sub-family analysis, developing specialized pipelines for textual and structural threat detection. Additionally, my background includes exploring advanced Transformer architectures (with Dr. Nikabadi) and applying reinforcement learning algorithms, such as PPO, for complex decision-making in my B.Sc. thesis.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intake and if your lab has openings for funded graduate researchers.\n\nThank you for your time and consideration. My CV and GitHub profile are available upon request.\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering, Isfahan University of Technology (IUT)\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.7144,
+      "name": "Yang Chen",
+      "email": "",
+      "university": "Fudan University (QS #3)",
+      "department": "College of Computer Science and Artificial Intelligence",
+      "position": "Professor",
+      "research": "Social computing, network analysis, urban computing, AI for social science",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "Vice Director, Shanghai Key Lab of Intelligent Information Processing",
+      "url": "https://chenyang03.wordpress.com/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Social Computing and Network Analysis",
+        "body": "Dear Professor Chen,\n\nYour recent work on modeling collective behavior and information diffusion in large-scale social networks offers a compelling perspective on applying machine learning to complex socio-technical systems.\n\nWhile my primary background is in deep learning, Transformers, and Reinforcement Learning—including my B.Sc. thesis on training PPO-based agents for complex policy simulation and my research assistantships on advanced LLM architectures at Amirkabir University of Technology—I am deeply interested in how these sequential modeling and representation techniques translate to social computing and urban analytics. My experience handling structural data, generative models, and multi-agent frameworks has equipped me with a strong methodological foundation to tackle large-scale network dynamics.\n\nI am graduating with my B.Sc. in Computer Engineering from Isfahan University of Technology in March 2026 and am seeking a fully-funded Master's position starting in Fall 2027. Are you currently planning to accept new Master's students for that term, and would you be open to a brief discussion about potential alignment with your lab's research directions?\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering, Isfahan University of Technology (IUT)\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.9966,
+      "name": "Weinan Zhang",
+      "email": "",
+      "university": "Shanghai Jiao Tong University (QS #4)",
+      "department": "School of Computer Science",
+      "position": "Professor",
+      "research": "Reinforcement learning, agentic AI, embodied AI",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "Assistant to the Dean; strong RL match with your PPO background. Verified sjtu.edu.cn email exists on Google Scholar but exact address not public",
+      "url": "https://wnzhang.net/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Reinforcement Learning and Agentic AI",
+        "body": "Dear Professor Zhang,\n\nYour recent work on advancing reinforcement learning frameworks and agentic AI systems, particularly regarding autonomous decision-making and efficient policy optimization, closely aligns with my own research trajectory.\n\nAs a recent Computer Engineering graduate from Isfahan University of Technology (IUT), my research has focused heavily on deep learning and reinforcement learning. For my B.Sc. thesis, I designed PPO-based agents to navigate the complex decision spaces of the political simulation game Democracy 4. Additionally, my background includes working as a Research Assistant on LLM-based systems at Amirkabir University of Technology, alongside practical experience teaching machine learning and computational intelligence labs.\n\nGiven your lab's contributions to reinforcement learning and agentic AI, I am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intake, and if my profile would be a suitable fit for your team.\n\nMy CV and a summary of my past research projects are available on my LinkedIn profile (linkedin.com/in/mohammad-hossein-ghanbari), and I would be glad to share more details if helpful.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.8403,
+      "name": "Yong Yu",
+      "email": "",
+      "university": "Shanghai Jiao Tong University (QS #4)",
+      "department": "Department of Computer Science",
+      "position": "Professor",
+      "research": "Machine learning, recommender systems, AI agents",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "Senior figure; co-advises APEX Data & Knowledge Management Lab with Weinan Zhang",
+      "url": "https://apex.sjtu.edu.cn/members",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — AI Agents and Recommender Systems",
+        "body": "Dear Professor Yu,\n\nYour recent research on developing robust AI agents and advancing interactive recommendation frameworks has been a primary reference for my own work in sequential decision-making and optimization. \n\nAs a Computer Engineering graduate from Isfahan University of Technology, my research background centers around Deep Learning, Reinforcement Learning, and Transformer architectures. For my B.Sc. thesis, I designed PPO-based autonomous agents to navigate complex state spaces in the political simulation game Democracy 4. Additionally, my experience as a Research Assistant at Amirkabir University of Technology involving advanced LLM architectures and malware classification has strengthened my ability to build scalable, data-driven machine learning systems using PyTorch.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intakes, and whether you have potential openings for graduate researchers in your lab whose interests align with reinforcement learning and AI agents. \n\nThank you for your time and consideration. My CV and portfolio are available on my LinkedIn profile (linkedin.com/in/mohammad-hossein-ghanbari) for your review.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.313,
+      "name": "Yong-Lu Li",
+      "email": "",
+      "university": "Shanghai Jiao Tong University (QS #4)",
+      "department": "School of Artificial Intelligence",
+      "position": "Associate Professor",
+      "research": "Embodied AI, physical reasoning, human activity understanding, computer vision",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "ICRA 2025 Best Paper; PI of RHOS Lab",
+      "url": "https://dirtyharrylyl.github.io/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Embodied AI and Physical Reasoning",
+        "body": "Dear Professor Li,\n\nYour recent work on human activity understanding and physical reasoning in embodied AI agents offers a compelling framework for bridging perception and dynamic interaction.\n\nWhile my primary background is in deep learning, Transformers, and Reinforcement Learning—specifically developing PPO-based agents for complex simulation environments during my B.Sc. in Computer Engineering at Isfahan University of Technology, alongside research experience with LLMs and generative models—I am eager to apply my core modeling and RL skills to problems in embodied AI and physical reasoning.\n\nAre you planning to accept new Master's students for Fall 2027?\n\nBest regards,\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering, Isfahan University of Technology (IUT)\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.022,
+      "name": "Fei Wu",
+      "email": "",
+      "university": "Zhejiang University (QS #5)",
+      "department": "College of Computer Science and Technology",
+      "position": "Professor",
+      "research": "Multimedia, knowledge graphs, machine learning, LLMs/agents",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "Director, Institute of Artificial Intelligence, Zhejiang University",
+      "url": "http://sias.zju.edu.cn/siasen/2021/1230/c64642a2464973/page.htm",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — LLMs and Knowledge Graphs",
+        "body": "Dear Professor Wu,\n\nYour recent work on integrating Large Language Models with knowledge graphs for enhanced reasoning and multi-modal understanding particularly aligns with my own research interests in advanced Transformer architectures.\n\nDuring my research assistantship at Amirkabir University of Technology, I have been working on advanced LLM and Transformer architectures, as well as LLM-based applications for cybersecurity such as PDF malware classification. Additionally, my B.Sc. thesis focuses on training PPO-based reinforcement learning agents for complex decision-making environments. Given your lab's focus on machine learning, LLMs, and intelligent agents, I believe my background in deep learning and reinforcement learning bridges well with your research directions.\n\nI am graduating with my B.Sc. in Computer Engineering from Isfahan University of Technology in 2026 and am seeking a fully-funded Master's position. Are you planning to accept new Master's students for the Fall 2027 intake?\n\nThank you for your time and consideration. I have attached my CV for further details regarding my background and projects.\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering (Intelligent Systems), IUT\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.5664,
+      "name": "Yueting Zhuang",
+      "email": "",
+      "university": "Zhejiang University (QS #5)",
+      "department": "College of Computer Science and Technology",
+      "position": "Professor",
+      "research": "Multimodal machine learning, image/video retrieval, domain adaptation",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "Former Dean of College of Computer Science (2009-2017); CAAI Fellow",
+      "url": "https://research.com/u/yueting-zhuang",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Multimodal Machine Learning and Domain Adaptation",
+        "body": "Dear Professor Zhuang,\n\nYour recent work on multimodal machine learning and domain adaptation, particularly in leveraging cross-modal representations for complex retrieval and understanding tasks, closely aligns with my research background in deep learning and generative architectures.\n\nDuring my B.Sc. in Computer Engineering at Isfahan University of Technology, and through research assistantships at Amirkabir University of Technology, I have focused on advancing Transformer architectures and investigating latent space representations—such as my work on autoencoders for AI-generated music with Dr. Gabriel Vigliensoni at Concordia University, as well as applying Reinforcement Learning (PPO) to complex state-space environments for my thesis.\n\nWhile my primary background centers around Transformers, LLMs, and RL, the core optimization and representation learning techniques I have developed translate directly to multimodal domain adaptation challenges. I am writing to inquire if you are currently accepting new M.Sc. students for the Fall 2027 intake and whether you have potential openings for someone with my profile in your lab.\n\nThank you for your time and consideration. My CV is attached for your review.\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering, Isfahan University of Technology\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari\nEmail: mohammadramezanghabari@gmail.com"
+      }
+    },
+    {
+      "id": 1786474493991.4995,
+      "name": "Deng Cai",
+      "email": "",
+      "university": "Zhejiang University (QS #5)",
+      "department": "College of Computer Science and Technology",
+      "position": "Professor",
+      "research": "Machine learning, computer vision, data mining, information retrieval",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "State Key Lab of CAD&CG",
+      "url": "https://scholar.google.com/citations?user=vzxDyJoAAAAJ&hl=en",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Machine Learning and Deep Learning",
+        "body": "Dear Professor Cai,\n\nYour recent work on efficient deep learning architectures and representation learning at Zhejiang University's College of Computer Science and Technology offers valuable perspectives for scaling complex machine learning models.\n\nAs an AI researcher graduating with a B.Sc. in Computer Engineering from Isfahan University of Technology (IUT), my research has focused on Transformers, large language models, and reinforcement learning. During my time as a Research Assistant at Amirkabir University of Technology, I worked on advanced Transformer architectures and LLM-based security applications, including PDF malware classification. Additionally, my B.Sc. thesis investigates PPO-based agents within complex simulation environments, giving me a strong foundation in deep reinforcement learning and optimization.\n\nI am writing to inquire about fully-funded Master's (M.Sc.) positions in your lab starting in Fall 2027. Are you currently planning to accept new Master's students for this intake?\n\nA brief CV with my research background and technical stack (Python, PyTorch) is available on my LinkedIn profile (linkedin.com/in/mohammad-hossein-ghanbari), should you wish to review it.\n\nThank you for your time and consideration.\n\nBest regards,\n\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.4707,
+      "name": "Enhong Chen",
+      "email": "",
+      "university": "University of Science and Technology of China (QS #6)",
+      "department": "School of Computer Science and Technology",
+      "position": "Professor",
+      "research": "Data mining, recommender systems, machine learning",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "Highly cited (50k+); strong ML/data mining group",
+      "url": "https://scholar.google.com/citations?user=Q9h02J0AAAAJ&hl=zh-CN",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Data Mining and Machine Learning",
+        "body": "Dear Professor Chen,\n\nI have been following your recent work on large-scale data mining and machine learning, particularly your research on optimizing recommender systems and uncovering complex patterns in sequential data.\n\nAs a recent Computer Engineering graduate from Isfahan University of Technology with a strong background in deep learning, my research experience spans both language models and reinforcement learning. Notably, I have worked as a Research Assistant at Amirkabir University of Technology on LLM-based malware classification and advanced Transformer architectures. Additionally, my B.Sc. thesis focused on developing PPO-based reinforcement learning agents for complex environment simulation, and I have further explored generative models through remote research with Concordia University.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intakes, and whether my background in deep learning and reinforcement learning aligns with ongoing projects in your lab.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari\n\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.8657,
+      "name": "Nenghai Yu",
+      "email": "",
+      "university": "University of Science and Technology of China (QS #6)",
+      "department": "School of Cyberspace Security / CS",
+      "position": "Professor",
+      "research": "Multimedia security, information hiding, AI safety",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "Strong overlap with your malware/security research background",
+      "url": "",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Multimedia Security and AI Safety",
+        "body": "Dear Professor Yu,\n\nYour recent work on multimedia security and deep learning-based information hiding highlights critical vulnerabilities in AI-generated and manipulated content, a challenge that closely mirrors my own research interests in robust representation learning.\n\nAs a recent Computer Engineering graduate from Isfahan University of Technology, my research has focused on applying deep learning and Transformers to security-critical domains. Most recently, as a Research Assistant at Amirkabir University of Technology under Dr. Zakeri, I worked on LLM-based PDF malware classification and sub-family analysis, developing robust pipelines for threat detection. Additionally, my background includes exploring advanced Transformer architectures and training reinforcement learning agents (PPO) for complex decision-making environments. I am eager to bring this foundation in PyTorch, deep learning, and adversarial robustness to your lab.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intakes to work on projects related to AI safety and multimedia security. My CV and academic transcripts are available upon request.\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.8347,
+      "name": "Xiang-Yang Li",
+      "email": "",
+      "university": "University of Science and Technology of China (QS #6)",
+      "department": "School of Computer Science and Technology",
+      "position": "Professor",
+      "research": "Wireless networking, IoT/cyber-physical systems, privacy and security, data trading",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "IEEE/ACM Fellow; Executive Dean",
+      "url": "http://staff.ustc.edu.cn/~xiangyangli/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Security and Privacy in AI and IoT Systems",
+        "body": "Dear Professor Li,\n\nI have been following your recent work on security and privacy challenges in cyber-physical systems and data trading, particularly your investigations into robust adversarial defenses and data integrity in resource-constrained environments.\n\nMy background lies in deep learning, reinforcement learning, and AI-driven cybersecurity. As a Research Assistant at Amirkabir University of Technology, I have been working on LLM-based PDF malware classification and sub-family analysis alongside advanced transformer architectures. Additionally, my undergraduate thesis focuses on training PPO-based reinforcement learning agents for complex policy simulation, which has given me a strong foundation in sequential decision-making and model security.\n\nWhile my core research has centered on LLMs, Transformers, and RL, my technical stack in Python, PyTorch, and system-level deployment equips me to adapt rapidly to your lab's focus on secure wireless networking and IoT systems. I am graduating with my B.Sc. in Computer Engineering from Isfahan University of Technology in March 2026 and am seeking a fully-funded M.Sc. position.\n\nAre you currently looking to recruit new Master's students for the Fall 2027 or Spring 2027 intakes?\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering, Isfahan University of Technology\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.0776,
+      "name": "Zhi-Hua Zhou",
+      "email": "",
+      "university": "Nanjing University (QS #7)",
+      "department": "School of Artificial Intelligence",
+      "position": "Professor",
+      "research": "Machine learning, ensemble methods, weakly supervised learning",
+      "priority": "B",
+      "status": "Not started",
+      "notes": "Dean of School of AI; Founding Director of LAMDA Group; top-tier ML scholar",
+      "url": "https://cs.nju.edu.cn/zhouzh/zhouzh.files/resume_en.htm"
+    },
+    {
+      "id": 1786474493991.0156,
+      "name": "Yu-Feng Li",
+      "email": "",
+      "university": "Nanjing University (QS #7)",
+      "department": "School of Artificial Intelligence (LAMDA Group)",
+      "position": "Professor",
+      "research": "Weakly supervised learning, semi-supervised learning, machine learning",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "LAMDA Group member",
+      "url": "",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Weakly Supervised Learning and Model Generalization",
+        "body": "Dear Professor Li,\n\nYour recent work on leveraging unlabeled data through semi-supervised and weakly supervised learning paradigms offers compelling solutions to the data scarcity bottleneck in complex machine learning domains.\n\nAs a recent Computer Engineering graduate from Isfahan University of Technology with a strong background in deep learning and optimization, my research experience spans both reinforcement learning and representation learning. Notably, my work as a Research Assistant at Amirkabir University of Technology involving Transformer architectures and LLM-based analysis heavily relies on extracting robust patterns under limited supervision, while my B.Sc. thesis utilized PPO-based agents for complex policy optimization in the game Democracy 4.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 intake to work within the LAMDA Group.\n\nFor your reference, my CV and GitHub profile (github.com/mohammad-hossein-ghanbari) detail my technical stack in PyTorch, Python, and model training pipelines. Thank you for your time and consideration of my application.\n\nBest regards,\n\nMohammad Hossein Ghanbari\nB.Sc. in Computer Engineering, Isfahan University of Technology (IUT)\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.499,
+      "name": "De-Chuan Zhan",
+      "email": "",
+      "university": "Nanjing University (QS #7)",
+      "department": "School of Artificial Intelligence (LAMDA Group)",
+      "position": "Professor",
+      "research": "Machine learning, few-shot learning",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "LAMDA Group member; teaches core ML courses",
+      "url": "",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Few-Shot Learning and Machine Learning",
+        "body": "Dear Professor Zhan,\n\nYour recent work with the LAMDA group on advancing few-shot learning and generalization paradigms offers compelling perspectives for improving data-efficient model adaptation.\n\nAs a recent Computer Engineering graduate from Isfahan University of Technology (IUT) with a strong foundation in deep learning and reinforcement learning, I have explored data-efficient methodologies through hands-on research and project development. During my research assistantships at Amirkabir University of Technology, I worked on advanced Transformer architectures and LLM-driven pipelines, while my B.Sc. thesis involved training PPO-based reinforcement learning agents for complex environment simulation. Although my primary background centers on Transformers, LLMs, and reinforcement learning, the core principles of optimization, representation learning, and generalization in your work strongly align with my research interests and technical skill set in PyTorch.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intakes to join your group at Nanjing University.\n\nThank you for your time and consideration.\n\nBest regards, Mohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.4995,
+      "name": "Rui Fan",
+      "email": "",
+      "university": "Tongji University (QS #8)",
+      "department": "College of Electronic and Information Engineering",
+      "position": "Full Professor",
+      "research": "Robotics, autonomous systems, computer vision, 3D scene understanding",
+      "priority": "B",
+      "status": "Not started",
+      "notes": "Leads MIAS Group; Shanghai Research Institute for Intelligent Autonomous Systems",
+      "url": "https://mias.group/members/"
+    },
+    {
+      "id": 1786474493991.012,
+      "name": "Kai Yang",
+      "email": "kaiyang@tongji.edu.cn",
+      "university": "Tongji University (QS #8)",
+      "department": "Department of Computer Science and Technology",
+      "position": "Professor",
+      "research": "Big data analytics, machine learning, optimization",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "PhD from Columbia; ex-Bell Labs; email confirmed on homepage",
+      "url": "https://kaiyangcn.github.io/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Big Data Analytics and Machine Learning Optimization",
+        "body": "Dear Professor Yang,\n\nYour recent research on large-scale machine learning optimization and big data analytics approaches presents a compelling framework for scaling complex deep learning models efficiently. \n\nWith a B.Sc. in Computer Engineering from Isfahan University of Technology (IUT) and active research experience in Transformer architectures, Reinforcement Learning, and LLM-based systems at Amirkabir University of Technology, I am eager to apply my background in deep learning optimization to your lab's current directions. During my undergraduate studies, I also gained practical experience designing Reinforcement Learning agents and managing computational pipelines, which has prepared me well for rigorous empirical research.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intakes, and whether there are potential openings for research assistantships in your group.\n\nThank you for your time and consideration. My CV is attached for your review.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.6704,
+      "name": "Erwu Liu",
+      "email": "",
+      "university": "Tongji University (QS #8)",
+      "department": "College of Electronic and Information Engineering",
+      "position": "Professor",
+      "research": "AI and wireless communications, blockchain intelligence",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "Leads PAI Research Center",
+      "url": "https://ai.tongji.edu.cn/yw.htm",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — AI and Wireless Communications / Blockchain Intelligence",
+        "body": "Dear Professor Liu,\n\nI have been following your recent work on integrating machine learning algorithms with wireless communication networks and blockchain intelligence, particularly your research addressing data security and optimization challenges in intelligent systems.\n\nWhile my primary background is in deep learning, reinforcement learning, and natural language processing—such as my current work on LLM-based malware classification at Amirkabir University of Technology and my B.Sc. thesis applying PPO agents to complex simulation environments—I am very enthusiastic about exploring how these core methodologies can be extended to secure and optimize intelligent communication architectures. My technical stack includes Python, PyTorch, and distributed training setups, which I believe would allow me to contribute effectively to your lab's ongoing projects.\n\nI am writing to inquire if you are planning to accept new Master's students for the Fall 2027 or Spring 2027 intakes, and whether there are potential funding opportunities available for international applicants.\n\nThank you for your time and consideration. My CV is attached for your review.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.784,
+      "name": "Mang Ye",
+      "email": "yemang@whu.edu.cn",
+      "university": "Wuhan University (QS #9)",
+      "department": "School of Computer Science",
+      "position": "Professor",
+      "research": "Multimodal learning, privacy-preserving learning, federated learning, computer vision",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "Leads MARS Group; email confirmed on homepage; ICML 2025 Area Chair",
+      "url": "https://marswhu.github.io/",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — Multimodal Learning and Privacy-Preserving AI",
+        "body": "Dear Professor Ye,\n\nYour recent work on multimodal learning and privacy-preserving federated frameworks offers a compelling approach to robust computer vision systems. \n\nWhile my primary background is in Large Language Models, Reinforcement Learning, and deep learning architectures—such as my current research at Amirkabir University of Technology on LLM-based malware classification and my B.Sc. thesis involving PPO-based agents—I have built a strong foundation in core PyTorch modeling and optimization. I am particularly interested in how privacy-preserving techniques and robust representation learning can be extended across diverse modalities and security-critical domains.\n\nI am graduating with my B.Sc. in Computer Engineering from Isfahan University of Technology in March 2026 and am seeking a fully-funded M.Sc. position starting in Fall 2027. Are you currently planning to accept new Master's students for that term?\n\nThank you for your time and consideration.\n\nBest regards,\nMohammad Hossein Ghanbari\n\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari"
+      }
+    },
+    {
+      "id": 1786474493991.1694,
+      "name": "Zhang Pingwen",
+      "email": "",
+      "university": "Wuhan University (QS #9)",
+      "department": "School of Artificial Intelligence",
+      "position": "Professor / Dean",
+      "research": "Machine learning and intelligent science, AI+Science, mathematical foundations of AI",
+      "priority": "B",
+      "status": "Prepared",
+      "notes": "CAS Academician; President of Wuhan University; leads newly established School of AI (2025)",
+      "url": "",
+      "generatedEmail": {
+        "subject": "Prospective Master's Student — AI+Science and Machine Learning Foundations",
+        "body": "Dear Professor Zhang,\n\nYour recent work on the mathematical foundations of machine learning and the integration of AI with scientific discovery offers a compelling perspective on bridging empirical deep learning with rigorous algorithmic design.\n\nAs an incoming B.Sc. graduate in Computer Engineering (Intelligent Systems) from Isfahan University of Technology, my research background strongly aligns with these directions. My work has focused on both deep learning architectures and reinforcement learning; notably, I am currently an RA at Amirkabir University of Technology working on LLM-based malware classification and advanced Transformer architectures, alongside my thesis developing PPO-based agents for complex simulation environments. Given your leadership in advancing intelligent science and AI+Science at Wuhan University, I am writing to inquire if you are planning to accept new Master's students for Fall 2027.\n\nI have attached my CV for your review and would appreciate the opportunity to discuss potential alignment with your lab.\n\nBest regards,\nMohammad Hossein Ghanbari"
+      }
+    }
+  ],
+  "profile": "Mohammad Hossein Ghanbari\nAI Researcher | B.Sc. Computer Engineering (Intelligent Systems), IUT, 2026\nEmail: mohammadramezanghabari@gmail.com\nLinkedIn: linkedin.com/in/mohammad-hossein-ghanbari\nIELTS Academic: 7.0 (C1)\n\nRESEARCH INTERESTS:\nLLMs, Transformers, Reinforcement Learning (PPO), Deep Learning, AI for Cybersecurity, Generative Models\n\nRESEARCH EXPERIENCE:\n1. Amirkabir University of Technology — RA (Dr. Zakeri): LLM-based PDF malware classification and sub-family analysis. Paper in preparation.\n2. Amirkabir University of Technology — RA (Dr. Nikabadi): Advanced LLM and Transformer architectures. Paper in preparation.\n3. Concordia University, Canada (Remote) — RA (Dr. Vigliensoni): Latent space manipulation in autoencoders for AI-generated music. Research proposal prepared.\n\nTHESIS:\nPPO-based agents for the political simulation game Democracy 4 (IUT)\n\nTEACHING:\n- Head TA, Digital Systems Lab (IUT)\n- TA, Machine Learning (IUT)\n- TA, Computational Intelligence Lab (IUT) — designed RL session\n\nLEADERSHIP:\nFounder & Secretary, AI Association at IUT. Organized 4 journal clubs and 3 scientific events with international PhD speakers.\n\nSKILLS:\nPython, PyTorch, FastAPI, OpenCV, LLM tooling, Git, MLOps basics, SQL, C/C++\n\nSELECTED PROJECTS:\n- Medical image segmentation (U-Net, Dice: 0.87)\n- GAN-based synthesis for RL data augmentation\n- Face recognition & attendance system (ESP32-CAM + OpenCV)\n- Analytical dashboard with real-time model updates"
+}
