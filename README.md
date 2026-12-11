@@ -71,6 +71,18 @@ python server.py
 - Backend: Python 3 (فقط کتابخانهٔ استاندارد — `http.server`, `smtplib`, `imaplib`)
 - AI: سازگار با هر API که فرمت OpenAI-style chat completions یا Gemini generateContent را پشتیبانی کند
 
+## Development and contributions
+
+Run the offline regression tests from the repository root:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+[![Offline tests](https://github.com/MH-Ghanbari/academic-outreach-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/MH-Ghanbari/academic-outreach-studio/actions/workflows/ci.yml)
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for privacy-safe development guidelines. Tests use synthetic records and do not send email or require credentials.
+
 ## 📄 لایسنس
 
 MIT — آزاد برای استفاده، تغییر و توزیع.
