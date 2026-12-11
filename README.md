@@ -1,5 +1,7 @@
 # 📬 Outreach Studio
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![Local first](https://img.shields.io/badge/Architecture-Local%20first-00897B)
+
 ابزار شخصی و لوکال برای مدیریت فرآیند ایمیل‌زنی به اساتید دانشگاه‌ها جهت اپلای — تولید ایمیل شخصی‌سازی‌شده با AI، ارسال واقعی از Gmail، پیگیری وضعیت هر استاد، و همگام‌سازی بین چند دستگاه روی شبکهٔ محلی. بدون هیچ سرور ابری یا دیتابیس بیرونی — همه‌چیز روی کامپیوتر خودت اجرا می‌شود.
 
 > A local-first, AI-assisted tool for managing academic outreach to professors: generate personalized emails, send them through your own Gmail account, track reply status, and sync across your own devices — no cloud backend, no account required.
