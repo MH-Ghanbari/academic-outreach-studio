@@ -31,8 +31,8 @@
 پیش‌نیاز: فقط **Python 3** (چیزی نیاز به `pip install` ندارد — همه از کتابخانهٔ استاندارد پایتون استفاده شده).
 
 ```bash
-git clone https://github.com/<username>/outreach-studio.git
-cd outreach-studio
+git clone https://github.com/MH-Ghanbari/academic-outreach-studio.git
+cd academic-outreach-studio
 python server.py
 ```
 
@@ -56,6 +56,8 @@ python server.py
 برای ارسال از جیمیل باید یک **App Password** بسازی (نه پسورد اصلی اکانتت) — از تنظیمات امنیتی گوگل (نیازمند فعال بودن 2-Step Verification).
 
 ## ⚠️ نکات امنیتی مهم (قبل از استفاده حتماً بخوان)
+
+> **Security notice:** This is a personal local-network application, not a production or multi-user service. It has no authentication and uses plain HTTP. Never expose it to the public internet or use it on an untrusted network. Do not commit credentials or personal outreach data.
 
 - سرور روی `0.0.0.0` گوش می‌دهد و **هیچ احراز هویتی ندارد**. یعنی هر کسی که به همان شبکهٔ Wi-Fi وصل باشد می‌تواند به API سرور دسترسی داشته باشد و از App Password ذخیره‌شده برای ارسال ایمیل استفاده کند. این ابزار فقط برای استفادهٔ شخصی روی شبکهٔ خانگی/قابل‌اعتماد طراحی شده — آن را روی شبکهٔ عمومی یا سرور اینترنتی expose نکن.
 - ارتباط بین مرورگر و سرور محلی روی HTTP ساده است (بدون TLS).
