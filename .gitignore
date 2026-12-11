@@ -1,0 +1,21 @@
+# Local personal data and credentials
+outreach_data.json
+outreach_data.json.tmp
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Editors and OS
+.vscode/
+.DS_Store
+Thumbs.db
